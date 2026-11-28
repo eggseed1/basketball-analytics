@@ -5,10 +5,10 @@
     "season": "2026-27",
     "snapshotDate": "2026-11-28",
     "disclaimer": "Stories are sorted by rules, so some may be missed or mislabeled. Evidence scores rate the reporting, not the odds of a move.",
-    "builtAt": "2026-11-28T18:29:42.393Z",
+    "builtAt": "2026-11-28T22:34:48.535Z",
     "rosterPlayerCount": 513,
-    "headlinesScanned": 19170,
-    "latestHeadlineAt": "2026-11-28T18:24:53.000Z",
+    "headlinesScanned": 19229,
+    "latestHeadlineAt": "2026-11-28T22:26:46.000Z",
     "latestTransactionDate": "2026-11-27",
     "tradeWindowStart": "2026-06-01",
     "feeds": [
@@ -17356,7 +17356,7 @@
         "4433247"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-11-28T18:29:42.393Z"
+      "resolvedAt": "2026-11-28T22:34:48.535Z"
     },
     {
       "clusterId": "mv-trade-2990984-20260922",
