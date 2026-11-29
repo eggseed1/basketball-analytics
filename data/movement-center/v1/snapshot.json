@@ -5,10 +5,10 @@
     "season": "2026-27",
     "snapshotDate": "2026-11-29",
     "disclaimer": "Stories are sorted by rules, so some may be missed or mislabeled. Evidence scores rate the reporting, not the odds of a move.",
-    "builtAt": "2026-11-29T18:57:10.565Z",
-    "rosterPlayerCount": 512,
-    "headlinesScanned": 19420,
-    "latestHeadlineAt": "2026-11-29T18:53:52.000Z",
+    "builtAt": "2026-11-29T22:46:17.375Z",
+    "rosterPlayerCount": 513,
+    "headlinesScanned": 19507,
+    "latestHeadlineAt": "2026-11-29T22:44:43.000Z",
     "latestTransactionDate": "2026-11-27",
     "tradeWindowStart": "2026-06-01",
     "feeds": [
@@ -116,7 +116,7 @@
     },
     "outlet:heavy": {
       "label": "Heavy",
-      "credibility": 12
+      "credibility": 16
     },
     "reporter:malika-andrews": {
       "label": "Malika Andrews (ESPN)",
@@ -682,7 +682,7 @@
         "mv-976d699a62c6757e"
       ],
       "evidenceClass": "reported",
-      "state": "unresolved",
+      "state": "expired",
       "firstSeenAt": "2026-09-30T13:45:35.000Z",
       "lastMeaningfulAt": "2026-09-30T19:02:52.000Z",
       "linkedPlayerIds": [
@@ -1708,7 +1708,7 @@
     {
       "id": "mv-trade-3917376-20261021",
       "headline": "Jaylen Brown and Jayson Tatum: trade talk",
-      "primaryClaimId": "mv-e3ac87411d8d9d38",
+      "primaryClaimId": "mv-d82cc3e81d87bb16",
       "claimIds": [
         "mv-2f0d84624ccb4107",
         "mv-bd26cacf446be7b2",
@@ -1740,12 +1740,13 @@
         "mv-f24fb05510153750",
         "mv-a8e1df2b9809ada1",
         "mv-3e6470d801a6a506",
-        "mv-0d01f2eae87ca349"
+        "mv-0d01f2eae87ca349",
+        "mv-d82cc3e81d87bb16"
       ],
       "evidenceClass": "reported",
       "state": "unresolved",
       "firstSeenAt": "2026-10-21T16:52:29.000Z",
-      "lastMeaningfulAt": "2026-11-10T21:09:53.000Z",
+      "lastMeaningfulAt": "2026-11-29T20:43:16.000Z",
       "linkedPlayerIds": [
         "3917376",
         "4065648"
@@ -15958,6 +15959,26 @@
       "isOriginal": false
     },
     {
+      "id": "mv-d82cc3e81d87bb16",
+      "clusterId": "mv-trade-3917376-20261021",
+      "summary": "Celtics Urged to Trade for 6’5″ ‘Elite 3-Level Scorer’ to Pair With Jayson Tatum",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "official_statement",
+      "publishedAt": "2026-11-29T20:43:16.000Z",
+      "sourceId": "outlet:heavy",
+      "sourceLabel": "Heavy",
+      "sourceUrl": "https://heavy.com/sports/nba/boston-celtics/celtics-trade-elite-scorer-tatum/",
+      "playerIds": [
+        "4065648"
+      ],
+      "teamIds": [
+        "2"
+      ],
+      "isOriginal": true
+    },
+    {
       "id": "mv-nba-tx-4e7ca40ab1c09a09",
       "clusterId": "mv-contract-3907387-20260904",
       "summary": "Signed guard Ben Simmons to a Contract.",
@@ -17418,7 +17439,7 @@
         "4433247"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-11-29T18:57:10.565Z"
+      "resolvedAt": "2026-11-29T22:46:17.375Z"
     },
     {
       "clusterId": "mv-trade-2990984-20260922",
@@ -17456,7 +17477,7 @@
         "3136195"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-11-29T18:57:10.565Z"
+      "resolvedAt": "2026-11-29T22:46:17.375Z"
     },
     {
       "clusterId": "mv-contract-4433629-20260930",
@@ -17467,6 +17488,14 @@
       "resolvedAt": "2026-09-30T12:00:00.000Z",
       "transactionRef": "nba-tx-2dfd265ed33302ce",
       "suppressTradeSpeculation": false
+    },
+    {
+      "clusterId": "mv-contract-4395625-20260930",
+      "playerIds": [
+        "4395625"
+      ],
+      "outcome": "expired",
+      "resolvedAt": "2026-11-29T22:46:17.375Z"
     },
     {
       "clusterId": "mv-contract-4432241-20261001",

@@ -2,7 +2,7 @@
   "meta": {
     "methodologyVersion": "p18c2-1.0",
     "snapshotDate": "2026-11-29",
-    "retrievedAt": "2026-11-29T19:06:02.500Z",
+    "retrievedAt": "2026-11-29T22:51:07.932Z",
     "sourceSet": [
       "espn-site-roster-live",
       "data/salaries/player-salaries-2000-2025.csv",
@@ -11,7 +11,7 @@
       "src/data/runtime/bref-team-contracts-snapshot.json",
       "data/cba/league-cap-seasons.json"
     ],
-    "sourceHash": "6f2ed280be6e246d5985b938ddf7d77e95c06ed61c3117354ad31306b35580bd",
+    "sourceHash": "240bbfbb3d7f43a9763dfbeffa43a297c620af565d891bcf176dbe7df678769c",
     "status": "VALIDATED",
     "season": "2026-27",
     "seasonStartYear": 2026
@@ -375,6 +375,29 @@
           "href": "/players/1642278"
         },
         {
+          "playerId": "1642885",
+          "playerName": "Mohamed Diawara",
+          "age": null,
+          "contractId": "cy-1642885-2026",
+          "contractType": "UNKNOWN",
+          "years": [
+            {
+              "contractId": "cy-1642885-2026",
+              "playerId": "1642885",
+              "franchiseId": "18",
+              "season": "2026-27",
+              "salary": 2232143,
+              "capHit": 2232143,
+              "guaranteedAmount": null,
+              "guaranteeStatus": "UNKNOWN",
+              "optionType": "UNKNOWN",
+              "source": "salary-index"
+            }
+          ],
+          "guaranteedTotal": null,
+          "href": "/players/1642885"
+        },
+        {
           "playerId": "1643022",
           "playerName": "Jaden Akins",
           "age": null,
@@ -424,12 +447,12 @@
       "futureCommitments": [
         {
           "season": "2026-27",
-          "totalSalaryDollars": 222367114,
-          "playersUnderContract": 14
+          "totalSalaryDollars": 224599257,
+          "playersUnderContract": 15
         }
       ],
-      "playerSalaryCommitments": 222367114,
-      "playersWithSalary": 14,
+      "playerSalaryCommitments": 224599257,
+      "playersWithSalary": 15,
       "playersWithoutSalary": 2
     },
     "draftAssets": {

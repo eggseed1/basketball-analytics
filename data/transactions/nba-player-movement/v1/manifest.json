@@ -2,7 +2,7 @@
   "source": "nba-player-movement",
   "datasetVersion": "1.0",
   "sourceUrl": "https://www.nba.com/players/transactions",
-  "builtAt": "2026-11-29T18:55:59.735Z",
+  "builtAt": "2026-11-29T22:45:03.407Z",
   "sourceRowCount": 10154,
   "eventCount": 9356,
   "alreadyCoveredCount": 4744,
