@@ -3,12 +3,12 @@
     "methodologyVersion": "movement-m1-0.2+movement-rules-v2",
     "status": "NEWS_INGEST_M1",
     "season": "2026-27",
-    "snapshotDate": "2026-11-28",
+    "snapshotDate": "2026-11-29",
     "disclaimer": "Stories are sorted by rules, so some may be missed or mislabeled. Evidence scores rate the reporting, not the odds of a move.",
-    "builtAt": "2026-11-28T22:34:48.535Z",
-    "rosterPlayerCount": 513,
-    "headlinesScanned": 19229,
-    "latestHeadlineAt": "2026-11-28T22:26:46.000Z",
+    "builtAt": "2026-11-29T18:57:10.565Z",
+    "rosterPlayerCount": 512,
+    "headlinesScanned": 19420,
+    "latestHeadlineAt": "2026-11-29T18:53:52.000Z",
     "latestTransactionDate": "2026-11-27",
     "tradeWindowStart": "2026-06-01",
     "feeds": [
@@ -172,7 +172,7 @@
     },
     "outlet:essentiallysports": {
       "label": "EssentiallySports",
-      "credibility": 12
+      "credibility": 16
     },
     "reporter:brian-windhorst": {
       "label": "Brian Windhorst (ESPN)",
@@ -523,7 +523,7 @@
         "mv-d141e915bc646db5"
       ],
       "evidenceClass": "reported",
-      "state": "unresolved",
+      "state": "expired",
       "firstSeenAt": "2026-09-23T19:38:13.000Z",
       "lastMeaningfulAt": "2026-09-30T18:49:26.000Z",
       "linkedPlayerIds": [
@@ -756,12 +756,13 @@
         "mv-d03b0f0220c1c013",
         "mv-d9f0fa0ad8391104",
         "mv-b0ce61c5570118d4",
-        "mv-cc0e6bd76dc8a910"
+        "mv-cc0e6bd76dc8a910",
+        "mv-bb64bcd96972badd"
       ],
       "evidenceClass": "reported",
       "state": "unresolved",
       "firstSeenAt": "2026-10-01T01:04:56.000Z",
-      "lastMeaningfulAt": "2026-11-27T18:58:00.000Z",
+      "lastMeaningfulAt": "2026-11-29T12:02:00.000Z",
       "linkedPlayerIds": [
         "6442",
         "6583",
@@ -2526,20 +2527,23 @@
     },
     {
       "id": "mv-trade-3064440-20261117",
-      "headline": "Zach LaVine: trade talk",
-      "primaryClaimId": "mv-faf73139bad11fa7",
+      "headline": "Zach LaVine: trade request",
+      "primaryClaimId": "mv-e589bb85ef45e8cf",
       "claimIds": [
-        "mv-faf73139bad11fa7"
+        "mv-faf73139bad11fa7",
+        "mv-e589bb85ef45e8cf",
+        "mv-6286ccea1a70c06f"
       ],
       "evidenceClass": "reported",
       "state": "unresolved",
       "firstSeenAt": "2026-11-17T19:18:04.000Z",
-      "lastMeaningfulAt": "2026-11-17T19:18:04.000Z",
+      "lastMeaningfulAt": "2026-11-29T15:56:11.000Z",
       "linkedPlayerIds": [
         "3064440"
       ],
       "linkedTeamIds": [
         "14",
+        "4",
         "23"
       ]
     },
@@ -15896,6 +15900,64 @@
       "isOriginal": true
     },
     {
+      "id": "mv-e589bb85ef45e8cf",
+      "clusterId": "mv-trade-3064440-20261117",
+      "summary": "Ex-Bulls Star Zach LaVine Denies NBA Trade Rumors With Clear Statement",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "denied",
+      "provenanceKind": "official_statement",
+      "publishedAt": "2026-11-29T00:27:19.000Z",
+      "sourceId": "outlet:heavy",
+      "sourceLabel": "Heavy",
+      "sourceUrl": "https://heavy.com/sports/nba/chicago-bulls/zach-lavine-denies-nba-trade-rumors-clear-statement/",
+      "playerIds": [
+        "3064440"
+      ],
+      "teamIds": [
+        "4"
+      ],
+      "isOriginal": true
+    },
+    {
+      "id": "mv-bb64bcd96972badd",
+      "clusterId": "mv-trade-6442-20261001",
+      "summary": "“Don’t Want Me Being the Barrier Between the Right Decision”: Draymond Green Declares Intentions to Sacrifice Himself Amid Growing Trade Rumors",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "official_statement",
+      "publishedAt": "2026-11-29T12:02:00.000Z",
+      "sourceId": "outlet:essentiallysports",
+      "sourceLabel": "EssentiallySports",
+      "sourceUrl": "https://www.essentiallysports.com/nba-active-basketball-news-dont-want-me-being-the-barrier-between-the-right-decision-draymond-green-declares-intentions-to-sacrifice-himself-amid-growing-trade-rumors/",
+      "playerIds": [
+        "6589"
+      ],
+      "teamIds": [],
+      "isOriginal": true
+    },
+    {
+      "id": "mv-6286ccea1a70c06f",
+      "clusterId": "mv-trade-3064440-20261117",
+      "summary": "Zach LaVine Disputes Report He Wants Trade From Kings",
+      "claimType": "trade_request",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "cites_report",
+      "publishedAt": "2026-11-29T15:56:11.000Z",
+      "sourceId": "outlet:heavy",
+      "sourceLabel": "Heavy",
+      "sourceUrl": "https://heavy.com/sports/nba/sacramento-kings/zach-lavine-disputes-he-wants-trade/",
+      "playerIds": [
+        "3064440"
+      ],
+      "teamIds": [
+        "23"
+      ],
+      "isOriginal": false
+    },
+    {
       "id": "mv-nba-tx-4e7ca40ab1c09a09",
       "clusterId": "mv-contract-3907387-20260904",
       "summary": "Signed guard Ben Simmons to a Contract.",
@@ -17356,7 +17418,7 @@
         "4433247"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-11-28T22:34:48.535Z"
+      "resolvedAt": "2026-11-29T18:57:10.565Z"
     },
     {
       "clusterId": "mv-trade-2990984-20260922",
@@ -17387,6 +17449,14 @@
       "resolvedAt": "2026-09-25T12:00:00.000Z",
       "transactionRef": "nba-tx-2e37f9a26a48f33b",
       "suppressTradeSpeculation": false
+    },
+    {
+      "clusterId": "mv-contract-3136195-20260923",
+      "playerIds": [
+        "3136195"
+      ],
+      "outcome": "expired",
+      "resolvedAt": "2026-11-29T18:57:10.565Z"
     },
     {
       "clusterId": "mv-contract-4433629-20260930",
