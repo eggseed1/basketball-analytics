@@ -135,7 +135,8 @@ const bigDrop = yearDelta(31, "average", "C");
 const wingDrop = yearDelta(31, "average", "SG");
 // Impact tracks development at a damped rate so long saves stay balanced.
 assert.ok(youngAvg > 0.04 && youngAvg < 0.2, `age 21 average ${youngAvg}`);
-assert.ok(youngBoom > youngAvg + 0.015, `boom ${youngBoom} avg ${youngAvg}`);
+// Ratings paths no longer change growth (mentality does), so boom must not stand out from average.
+assert.ok(Math.abs(youngBoom - youngAvg) < 0.015, `boom ${youngBoom} avg ${youngAvg}`);
 assert.ok(youngBust < 0.08, `bust ${youngBust}`);
 assert.ok(peak > -0.08 && peak < 0.1, `age 28 ${peak}`);
 assert.ok(earlyDrop < -0.15 && earlyDrop > -0.5, `age 33 ${earlyDrop}`);
@@ -174,7 +175,8 @@ const classGain = mean(classOf.map((player) => player.ratings.impact)) - 0.4;
 assert.ok(classGain > 0.2 && classGain < 1.2, `six-year class gain ${classGain}`);
 const boomGain = mean(classOf.slice(0, 12).map((player) => player.ratings.impact)) - 0.4;
 const bustGain = mean(classOf.slice(28).map((player) => player.ratings.impact)) - 0.4;
-assert.ok(boomGain > bustGain + 0.35, `boom ${boomGain} bust ${bustGain}`);
+// Boom and bust paths are neutral for growth now; only mentality moves the curve.
+assert.ok(Math.abs(boomGain - bustGain) < 0.1, `boom ${boomGain} bust ${bustGain}`);
 
 const glass = playerSheet({
   ...base,
