@@ -5,10 +5,10 @@
     "season": "2026-27",
     "snapshotDate": "2026-12-01",
     "disclaimer": "Stories are sorted by rules, so some may be missed or mislabeled. Evidence scores rate the reporting, not the odds of a move.",
-    "builtAt": "2026-12-01T12:54:55.680Z",
+    "builtAt": "2026-12-01T16:04:00.025Z",
     "rosterPlayerCount": 513,
-    "headlinesScanned": 20162,
-    "latestHeadlineAt": "2026-12-01T12:54:16.000Z",
+    "headlinesScanned": 20249,
+    "latestHeadlineAt": "2026-12-01T16:01:37.000Z",
     "latestTransactionDate": "2026-11-30",
     "tradeWindowStart": "2026-06-01",
     "feeds": [
@@ -760,12 +760,13 @@
         "mv-b0ce61c5570118d4",
         "mv-cc0e6bd76dc8a910",
         "mv-bb64bcd96972badd",
-        "mv-e9e1a2a69972fa9f"
+        "mv-e9e1a2a69972fa9f",
+        "mv-6c534acfb2de068e"
       ],
       "evidenceClass": "reported",
       "state": "unresolved",
       "firstSeenAt": "2026-10-01T01:04:56.000Z",
-      "lastMeaningfulAt": "2026-11-30T08:18:42.000Z",
+      "lastMeaningfulAt": "2026-12-01T14:38:51.000Z",
       "linkedPlayerIds": [
         "6442",
         "6583",
@@ -840,7 +841,7 @@
         "mv-4e00441a48c7c35b"
       ],
       "evidenceClass": "reported",
-      "state": "unresolved",
+      "state": "expired",
       "firstSeenAt": "2026-10-02T07:44:30.000Z",
       "lastMeaningfulAt": "2026-10-02T12:57:08.000Z",
       "linkedPlayerIds": [
@@ -16236,6 +16237,27 @@
       "isOriginal": false
     },
     {
+      "id": "mv-6c534acfb2de068e",
+      "clusterId": "mv-trade-6442-20261001",
+      "summary": "Wizards rumors: Shams Charania declares it’s ‘do-or-die time’ with Anthony Davis as trade buzz ramps up",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "cites_report",
+      "publishedAt": "2026-12-01T14:38:51.000Z",
+      "sourceId": "reporter:shams-charania",
+      "sourceLabel": "ClutchPoints, citing Shams Charania (ESPN)",
+      "reporterLabel": "Shams Charania",
+      "sourceUrl": "https://clutchpoints.com/nba/washington-wizards/wizards-rumors-shams-charania-declares-its-do-or-die-time-with-anthony-davis-as-trade-buzz-ramps-up",
+      "playerIds": [
+        "6583"
+      ],
+      "teamIds": [
+        "27"
+      ],
+      "isOriginal": false
+    },
+    {
       "id": "mv-nba-tx-4e7ca40ab1c09a09",
       "clusterId": "mv-contract-3907387-20260904",
       "summary": "Signed guard Ben Simmons to a Contract.",
@@ -17696,7 +17718,7 @@
         "4433247"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-01T12:54:55.680Z"
+      "resolvedAt": "2026-12-01T16:04:00.025Z"
     },
     {
       "clusterId": "mv-trade-2990984-20260922",
@@ -17734,7 +17756,7 @@
         "3136195"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-01T12:54:55.680Z"
+      "resolvedAt": "2026-12-01T16:04:00.025Z"
     },
     {
       "clusterId": "mv-contract-4433629-20260930",
@@ -17752,7 +17774,7 @@
         "4395625"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-01T12:54:55.680Z"
+      "resolvedAt": "2026-12-01T16:04:00.025Z"
     },
     {
       "clusterId": "mv-contract-4432241-20261001",
@@ -17770,7 +17792,15 @@
         "3102531"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-01T12:54:55.680Z"
+      "resolvedAt": "2026-12-01T16:04:00.025Z"
+    },
+    {
+      "clusterId": "mv-contract-4701208-20261002",
+      "playerIds": [
+        "4701208"
+      ],
+      "outcome": "expired",
+      "resolvedAt": "2026-12-01T16:04:00.025Z"
     },
     {
       "clusterId": "mv-contract-4709138-20261002",
