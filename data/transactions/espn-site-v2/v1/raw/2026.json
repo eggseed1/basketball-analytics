@@ -2,12 +2,12 @@
   "source": "espn-site-v2-transactions",
   "datasetVersion": "1.0",
   "espnCalendarYear": 2026,
-  "fetchedAt": "2026-11-30T23:44:17.825Z",
+  "fetchedAt": "2026-12-01T06:57:04.600Z",
   "apiCount": 449,
   "rows": [
     {
       "date": "2026-11-30T08:00Z",
-      "description": "Signed G Cam Thomas to a rest-of-season contract.",
+      "description": "Signed G Cam Thomas to a rest-of-season contract. Waived C Tony Bradley.",
       "team": {
         "id": "26",
         "abbreviation": "UTAH",

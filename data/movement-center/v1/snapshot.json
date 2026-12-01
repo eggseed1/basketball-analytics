@@ -3,12 +3,12 @@
     "methodologyVersion": "movement-m1-0.2+movement-rules-v2",
     "status": "NEWS_INGEST_M1",
     "season": "2026-27",
-    "snapshotDate": "2026-11-30",
+    "snapshotDate": "2026-12-01",
     "disclaimer": "Stories are sorted by rules, so some may be missed or mislabeled. Evidence scores rate the reporting, not the odds of a move.",
-    "builtAt": "2026-11-30T23:45:45.393Z",
+    "builtAt": "2026-12-01T06:58:23.344Z",
     "rosterPlayerCount": 513,
-    "headlinesScanned": 19920,
-    "latestHeadlineAt": "2026-11-30T23:26:37.000Z",
+    "headlinesScanned": 20074,
+    "latestHeadlineAt": "2026-12-01T06:57:41.000Z",
     "latestTransactionDate": "2026-11-30",
     "tradeWindowStart": "2026-06-01",
     "feeds": [
@@ -17696,7 +17696,7 @@
         "4433247"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-11-30T23:45:45.393Z"
+      "resolvedAt": "2026-12-01T06:58:23.344Z"
     },
     {
       "clusterId": "mv-trade-2990984-20260922",
@@ -17734,7 +17734,7 @@
         "3136195"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-11-30T23:45:45.393Z"
+      "resolvedAt": "2026-12-01T06:58:23.344Z"
     },
     {
       "clusterId": "mv-contract-4433629-20260930",
@@ -17752,7 +17752,7 @@
         "4395625"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-11-30T23:45:45.393Z"
+      "resolvedAt": "2026-12-01T06:58:23.344Z"
     },
     {
       "clusterId": "mv-contract-4432241-20261001",
@@ -17770,7 +17770,7 @@
         "3102531"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-11-30T23:45:45.393Z"
+      "resolvedAt": "2026-12-01T06:58:23.344Z"
     },
     {
       "clusterId": "mv-contract-4709138-20261002",
