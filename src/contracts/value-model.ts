@@ -143,13 +143,15 @@ export function horizonError(
 ): number {
   const table = params.errorByHorizon;
   const last = table.length - 1;
-  let row = table[Math.min(horizon, last + 1) - 1];
-  if (horizon > table.length && table.length >= 2) {
+  // A target at or before the last observed season has no projection year; use the first-year error.
+  const h = Math.max(1, horizon);
+  let row = table[Math.min(h, last + 1) - 1];
+  if (h > table.length && table.length >= 2) {
     const grow = {
       base: table[last].base - table[last - 1].base,
       perK: table[last].perK - table[last - 1].perK,
     };
-    const extra = horizon - table.length;
+    const extra = h - table.length;
     row = {
       base: table[last].base + Math.max(0, grow.base) * extra,
       perK: table[last].perK + Math.max(0, grow.perK) * extra,

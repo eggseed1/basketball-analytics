@@ -32,7 +32,7 @@ async function main() {
     .split(",")
     .map((s) => s.trim())
     .filter(Boolean);
-  const seasonsToBuild = [...listBundledBrefSeasons()]
+  const seasonsToBuild = [...(await listBundledBrefSeasons())]
     .sort()
     .filter((season) => only.length === 0 || only.includes(season));
 

@@ -170,14 +170,14 @@ function brandFor(teamId: string | null | undefined): TeamBrand | null {
 
 type PlayerCard = { id: string; name: string; teamId: string; teamName: string; pos: string | null };
 
-function statLine(espnId: string, season: string) {
-  const pick = (s: string) => {
-    const row = getBundledBrefPeerBoard(s).find((r) => r.playerId === espnId);
+async function statLine(espnId: string, season: string) {
+  const pick = async (s: string) => {
+    const row = (await getBundledBrefPeerBoard(s)).find((r) => r.playerId === espnId);
     return row && row.gamesPlayed > 0 ? { season: s, row } : null;
   };
-  const now = pick(season);
+  const now = await pick(season);
   if (now && now.row.gamesPlayed >= MIN_GAMES) return now;
-  return pick(priorSeasonForStats(season)) ?? now;
+  return (await pick(priorSeasonForStats(season))) ?? now;
 }
 
 function drbl(espnId: string, season: string) {
@@ -197,7 +197,7 @@ async function playerImage(p: PlayerCard, season: string, fonts: Font[]): Promis
     dataUri(`https://a.espncdn.com/i/headshots/nba/players/full/${p.id}.png`),
     dataUri(teamLogoUrl(brand?.id, 500)),
   ]);
-  const line = statLine(p.id, season);
+  const line = await statLine(p.id, season);
   const rating = drbl(p.id, season);
   const stats: ReactNode[] = [];
   if (line) {
