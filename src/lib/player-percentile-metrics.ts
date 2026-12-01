@@ -499,18 +499,21 @@ function buildMaskedPercentileMetrics(
         interpretation === "lower_is_better");
 
     options?.onPool?.(opts.id, opts.values);
-    // Fast / edge hero skips peer boards; rank from baked cutoffs when the pool is empty.
+    // Rank from the same baked cutoffs in every mode when they exist. Fast
+    // (SSR) and full (client upgrade) otherwise disagree: fast read cutoffs,
+    // full read the live peer pool, and the panel visibly re-ranked on swap.
+    // Peer boards still drive comps and sparkline fill-in when present.
     const viewCutoffs = seasonCutoffs?.(seasonStats.season, opts.id);
-    if (!opts.values.length && !(viewCutoffs && viewCutoffs.length > 1)) {
+    const hasViewCutoffs = Boolean(viewCutoffs && viewCutoffs.length > 1);
+    if (!opts.values.length && !hasViewCutoffs) {
       return;
     }
-    const raw = opts.values.length
-      ? percentileOf(opts.value, opts.values)
-      : percentileFromCutoffs(opts.value, viewCutoffs!);
+    const raw = hasViewCutoffs
+      ? percentileFromCutoffs(opts.value, viewCutoffs!)
+      : percentileOf(opts.value, opts.values);
     const percentile = opts.invert ? 100 - raw : raw;
     const series = seasonCutoffs
       ? opts.series.map((point) => {
-          if (point.percentile != null) return point;
           const cutoffs = seasonCutoffs(point.fullSeason, opts.id);
           if (!cutoffs?.length) return point;
           const rank = percentileFromCutoffs(point.value, cutoffs);
