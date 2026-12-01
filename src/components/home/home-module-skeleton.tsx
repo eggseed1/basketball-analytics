@@ -46,8 +46,8 @@ const HEIGHT: Record<HomeModuleId, string> = {
   "season-glance": "h-[2315px] lg:h-[1320px]",
   news: "h-[715px] lg:h-[596px]",
   "contract-showcase": "h-[420px] lg:h-[400px]",
-  /* Header outside + surface list: chips and five rows. */
-  "rookie-tracker": "h-[520px] lg:h-[440px]",
+  /* Header outside + surface list: chips and five sentiment-sized rows. */
+  "rookie-tracker": "h-[380px] lg:h-[320px]",
 };
 
 function Bar({ className }: { className?: string }) {

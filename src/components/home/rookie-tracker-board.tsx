@@ -72,8 +72,8 @@ function RookieRow({
     <>
       <span
         className={cn(
-          type.bodySm,
-          "w-5 shrink-0 text-center font-bold tabular-nums",
+          type.caption,
+          "w-4 shrink-0 text-center font-bold tabular-nums",
           lead ? "text-foreground" : "text-muted-foreground"
         )}
         aria-hidden
@@ -85,26 +85,25 @@ function RookieRow({
         espnId={row.playerId}
         name={row.name}
         teamKey={row.teamAbbr}
-        size="md"
-        className="h-12 w-12 shrink-0 sm:h-14 sm:w-14"
+        size="sm"
       />
       <div className="min-w-0 flex-1">
-        <p className={cn(type.body, "truncate font-semibold")}>{row.name}</p>
-        <div className="mt-0.5 flex items-center gap-1.5">
+        <p className={cn(type.bodySm, "truncate font-semibold")}>{row.name}</p>
+        <div className="flex items-center gap-1">
           <TeamLogo teamKey={row.teamAbbr} size="xs" />
           <span className={cn(type.caption, "truncate text-muted-foreground")}>
             {secondary}
           </span>
         </div>
       </div>
-      <span className={cn(type.body, "shrink-0 font-bold tabular-nums")}>
+      <span className={cn(type.bodySm, "shrink-0 font-bold tabular-nums")}>
         {primary}
       </span>
     </>
   );
 
   const rowClass = cn(
-    "flex items-center gap-3 rounded-xl px-2 py-2.5 transition-colors hover:bg-secondary/70",
+    "flex items-center gap-2.5 rounded-xl px-2 py-1.5 transition-colors hover:bg-secondary/70",
     lead && "bg-secondary/35"
   );
 
