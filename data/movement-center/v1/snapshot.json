@@ -3,13 +3,13 @@
     "methodologyVersion": "movement-m1-0.2+movement-rules-v2",
     "status": "NEWS_INGEST_M1",
     "season": "2026-27",
-    "snapshotDate": "2026-11-29",
+    "snapshotDate": "2026-12-01",
     "disclaimer": "Stories are sorted by rules, so some may be missed or mislabeled. Evidence scores rate the reporting, not the odds of a move.",
-    "builtAt": "2026-11-29T22:46:17.375Z",
+    "builtAt": "2026-12-01T12:54:55.680Z",
     "rosterPlayerCount": 513,
-    "headlinesScanned": 19507,
-    "latestHeadlineAt": "2026-11-29T22:44:43.000Z",
-    "latestTransactionDate": "2026-11-27",
+    "headlinesScanned": 20162,
+    "latestHeadlineAt": "2026-12-01T12:54:16.000Z",
+    "latestTransactionDate": "2026-11-30",
     "tradeWindowStart": "2026-06-01",
     "feeds": [
       "Basketball News",
@@ -84,7 +84,7 @@
     },
     "outlet:yahoo-sports": {
       "label": "Yahoo Sports",
-      "credibility": 16
+      "credibility": 12
     },
     "outlet:espn": {
       "label": "ESPN",
@@ -100,11 +100,11 @@
     },
     "outlet:talkbasket": {
       "label": "TalkBasket",
-      "credibility": 12
+      "credibility": 16
     },
     "outlet:clutchpoints": {
       "label": "ClutchPoints",
-      "credibility": 12
+      "credibility": 16
     },
     "reporter:fred-katz": {
       "label": "Fred Katz (The Athletic)",
@@ -219,7 +219,7 @@
       "credibility": 22
     },
     "reporter:tim-macmahon": {
-      "label": "Tim MacMahon. (ESPN)",
+      "label": "Tim MacMahon (ESPN)",
       "credibility": 18
     },
     "reporter:shams-charania-on": {
@@ -632,7 +632,7 @@
     },
     {
       "id": "mv-contract-6583-20260929",
-      "headline": "Anthony Davis: extension talks with the Raptors",
+      "headline": "Anthony Davis: extension talks with the Wizards",
       "primaryClaimId": "mv-fe22382571817f01",
       "claimIds": [
         "mv-fe22382571817f01",
@@ -640,12 +640,14 @@
         "mv-500720ece277bd6d",
         "mv-3dfc173ec5bd72c3",
         "mv-752271738148b154",
-        "mv-6fb4c934e4f339eb"
+        "mv-6fb4c934e4f339eb",
+        "mv-211f1f450e69dbd1",
+        "mv-3beb243d0337e226"
       ],
       "evidenceClass": "reported",
       "state": "unresolved",
       "firstSeenAt": "2026-09-29T16:09:17.000Z",
-      "lastMeaningfulAt": "2026-11-25T04:44:53.000Z",
+      "lastMeaningfulAt": "2026-11-30T18:34:11.000Z",
       "linkedPlayerIds": [
         "6583"
       ],
@@ -757,12 +759,13 @@
         "mv-d9f0fa0ad8391104",
         "mv-b0ce61c5570118d4",
         "mv-cc0e6bd76dc8a910",
-        "mv-bb64bcd96972badd"
+        "mv-bb64bcd96972badd",
+        "mv-e9e1a2a69972fa9f"
       ],
       "evidenceClass": "reported",
       "state": "unresolved",
       "firstSeenAt": "2026-10-01T01:04:56.000Z",
-      "lastMeaningfulAt": "2026-11-29T12:02:00.000Z",
+      "lastMeaningfulAt": "2026-11-30T08:18:42.000Z",
       "linkedPlayerIds": [
         "6442",
         "6583",
@@ -772,7 +775,8 @@
         "6589",
         "4277905",
         "3112335",
-        "3136195"
+        "3136195",
+        "3102531"
       ],
       "linkedTeamIds": [
         "6",
@@ -817,7 +821,7 @@
         "mv-064ce839e6e3a6bd"
       ],
       "evidenceClass": "rumored",
-      "state": "unresolved",
+      "state": "expired",
       "firstSeenAt": "2026-10-01T21:55:12.000Z",
       "lastMeaningfulAt": "2026-10-01T21:55:12.000Z",
       "linkedPlayerIds": [
@@ -2022,7 +2026,7 @@
     {
       "id": "mv-trade-4397688-20261030",
       "headline": "Trey Murphy III, Derrick White and others: trade talk",
-      "primaryClaimId": "mv-e2e9babe6a8e24a1",
+      "primaryClaimId": "mv-abd9331f5d00b9c3",
       "claimIds": [
         "mv-a8db5e230a6eb5a1",
         "mv-180e9ad564a42c01",
@@ -2032,12 +2036,13 @@
         "mv-2d2bdbfde21527d8",
         "mv-42dfa949e524d423",
         "mv-29749a5bd57ed7cb",
-        "mv-e2e9babe6a8e24a1"
+        "mv-e2e9babe6a8e24a1",
+        "mv-abd9331f5d00b9c3"
       ],
       "evidenceClass": "reported",
       "state": "unresolved",
       "firstSeenAt": "2026-10-30T18:05:58.000Z",
-      "lastMeaningfulAt": "2026-11-27T15:30:46.000Z",
+      "lastMeaningfulAt": "2026-11-30T00:15:55.000Z",
       "linkedPlayerIds": [
         "4397688",
         "3078576",
@@ -2052,7 +2057,8 @@
         "3",
         "9",
         "14",
-        "18"
+        "18",
+        "13"
       ]
     },
     {
@@ -2528,17 +2534,19 @@
     },
     {
       "id": "mv-trade-3064440-20261117",
-      "headline": "Zach LaVine: trade request",
-      "primaryClaimId": "mv-e589bb85ef45e8cf",
+      "headline": "Zach LaVine: trade talk",
+      "primaryClaimId": "mv-86b8ddf0866d1122",
       "claimIds": [
         "mv-faf73139bad11fa7",
         "mv-e589bb85ef45e8cf",
-        "mv-6286ccea1a70c06f"
+        "mv-6286ccea1a70c06f",
+        "mv-d3062ca4097cc0fa",
+        "mv-86b8ddf0866d1122"
       ],
       "evidenceClass": "reported",
       "state": "unresolved",
       "firstSeenAt": "2026-11-17T19:18:04.000Z",
-      "lastMeaningfulAt": "2026-11-29T15:56:11.000Z",
+      "lastMeaningfulAt": "2026-11-30T16:41:51.000Z",
       "linkedPlayerIds": [
         "3064440"
       ],
@@ -2828,6 +2836,46 @@
       ],
       "linkedTeamIds": [
         "29"
+      ]
+    },
+    {
+      "id": "mv-contract-2990992-20261130",
+      "headline": "Marcus Smart: free agency",
+      "primaryClaimId": "mv-a617a7e22401ba84",
+      "claimIds": [
+        "mv-e41e802336517b79",
+        "mv-86de975e07ff5814",
+        "mv-a617a7e22401ba84"
+      ],
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "firstSeenAt": "2026-11-30T14:00:00.000Z",
+      "lastMeaningfulAt": "2026-11-30T17:08:10.000Z",
+      "linkedPlayerIds": [
+        "2990992"
+      ],
+      "linkedTeamIds": [
+        "13",
+        "10"
+      ]
+    },
+    {
+      "id": "mv-contract-3907498-20261130",
+      "headline": "Matisse Thybulle and Ziaire Williams: free agency",
+      "primaryClaimId": "mv-b4d864496ec5df38",
+      "claimIds": [
+        "mv-b4d864496ec5df38"
+      ],
+      "evidenceClass": "rumored",
+      "state": "unresolved",
+      "firstSeenAt": "2026-11-30T18:32:39.000Z",
+      "lastMeaningfulAt": "2026-11-30T18:32:39.000Z",
+      "linkedPlayerIds": [
+        "3907498",
+        "4433137"
+      ],
+      "linkedTeamIds": [
+        "13"
       ]
     },
     {
@@ -15979,6 +16027,215 @@
       "isOriginal": true
     },
     {
+      "id": "mv-abd9331f5d00b9c3",
+      "clusterId": "mv-trade-4397688-20261030",
+      "summary": "Lakers Proposed to Land 6’11” Elite 3-PT Shooter in Major Trey Murphy NBA Trade",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "official_statement",
+      "publishedAt": "2026-11-30T00:15:55.000Z",
+      "sourceId": "outlet:heavy",
+      "sourceLabel": "Heavy",
+      "sourceUrl": "https://heavy.com/sports/nba/los-angeles-lakers/lakers-land-shooter-trey-murphy-trade/",
+      "playerIds": [
+        "4397688"
+      ],
+      "teamIds": [
+        "13"
+      ],
+      "isOriginal": true
+    },
+    {
+      "id": "mv-d3062ca4097cc0fa",
+      "clusterId": "mv-trade-3064440-20261117",
+      "summary": "Kings Believed To Be Willing To Trade Zach LaVine",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "cites_report",
+      "publishedAt": "2026-11-30T06:06:19.000Z",
+      "sourceId": "reporter:marc-stein",
+      "sourceLabel": "RealGM, citing Marc Stein (The Stein Line)",
+      "reporterLabel": "Marc Stein, Jake Fischer",
+      "sourceUrl": "https://basketball.realgm.com/wiretap/288283/Kings-Believed-To-Be-Willing-To-Trade-Zach-LaVine",
+      "playerIds": [
+        "3064440"
+      ],
+      "teamIds": [
+        "23"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-e9e1a2a69972fa9f",
+      "clusterId": "mv-trade-6442-20261001",
+      "summary": "Warriors Trade Rumor: Jimmy Butler & Draymond Green’s Future in Question as Kristaps Porzingis Saga Continues",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "cites_report",
+      "publishedAt": "2026-11-30T08:18:42.000Z",
+      "sourceId": "reporter:jake-fischer",
+      "sourceLabel": "Basketball News, citing Jake Fischer (The Stein Line)",
+      "reporterLabel": "Jake Fischer",
+      "sourceUrl": "https://www.basketballnews.com/news/basketballnews-nba-active-news-golden-state-warriors-trade-rumor-jimmy-butler-draymond-greens-future-in-question-as-kristaps-porzingis-saga-continues/",
+      "playerIds": [
+        "6430",
+        "6589",
+        "3102531"
+      ],
+      "teamIds": [
+        "9"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-e41e802336517b79",
+      "clusterId": "mv-contract-2990992-20261130",
+      "summary": "Marcus Smart gets blunt, ‘disappointed’ with how Lakers handled free agency",
+      "claimType": "free_agent_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "official_statement",
+      "publishedAt": "2026-11-30T14:00:00.000Z",
+      "sourceId": "outlet:new-york-post",
+      "sourceLabel": "New York Post",
+      "sourceUrl": "https://nypost.com/2026/11/30/sports/marcus-smart-gets-real-what-with-lakers-in-free-agency/",
+      "playerIds": [
+        "2990992"
+      ],
+      "teamIds": [
+        "13"
+      ],
+      "isOriginal": true
+    },
+    {
+      "id": "mv-86de975e07ff5814",
+      "clusterId": "mv-contract-2990992-20261130",
+      "summary": "Marcus Smart accuses Lakers of being ‘not genuine’ in free agency",
+      "claimType": "free_agent_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "official_statement",
+      "publishedAt": "2026-11-30T15:57:41.000Z",
+      "sourceId": "outlet:talkbasket",
+      "sourceLabel": "TalkBasket",
+      "sourceUrl": "https://www.talkbasket.net/231048-marcus-smart-accuses-lakers-of-being-not-genuine-in-free-agency",
+      "playerIds": [
+        "2990992"
+      ],
+      "teamIds": [
+        "13"
+      ],
+      "isOriginal": true
+    },
+    {
+      "id": "mv-211f1f450e69dbd1",
+      "clusterId": "mv-contract-6583-20260929",
+      "summary": "Anthony Davis Won't 'Apply Pressure' To Wizards On Contract",
+      "claimType": "contract_movement",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "cites_report",
+      "publishedAt": "2026-11-30T16:28:07.000Z",
+      "sourceId": "reporter:brian-windhorst",
+      "sourceLabel": "RealGM, citing Brian Windhorst (ESPN)",
+      "reporterLabel": "Brian Windhorst",
+      "sourceUrl": "https://basketball.realgm.com/wiretap/288286/Anthony-Davis-Wont-Apply-Pressure-To-Wizards-On-Contract",
+      "playerIds": [
+        "6583"
+      ],
+      "teamIds": [
+        "27"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-86b8ddf0866d1122",
+      "clusterId": "mv-trade-3064440-20261117",
+      "summary": "Kings rumors: The latest Zach LaVine trade update is an obvious one after he blasted rumor as ‘false s**t’",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "official_statement",
+      "publishedAt": "2026-11-30T16:41:51.000Z",
+      "sourceId": "outlet:clutchpoints",
+      "sourceLabel": "ClutchPoints",
+      "sourceUrl": "https://clutchpoints.com/nba/sacramento-kings/kings-rumors-the-latest-zach-lavine-trade-update-obvious-one-blasted-rumor-false",
+      "playerIds": [
+        "3064440"
+      ],
+      "teamIds": [
+        "23"
+      ],
+      "isOriginal": true
+    },
+    {
+      "id": "mv-a617a7e22401ba84",
+      "clusterId": "mv-contract-2990992-20261130",
+      "summary": "Rockets’ Marcus Smart calls out Lakers for ‘not being genuine’ in free agency",
+      "claimType": "free_agent_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "official_statement",
+      "publishedAt": "2026-11-30T17:08:10.000Z",
+      "sourceId": "outlet:clutchpoints",
+      "sourceLabel": "ClutchPoints",
+      "sourceUrl": "https://clutchpoints.com/nba/houston-rockets/rockets-news-marcus-smart-calls-out-lakers-not-being-genuine-free-agency",
+      "playerIds": [
+        "2990992"
+      ],
+      "teamIds": [
+        "10",
+        "13"
+      ],
+      "isOriginal": true
+    },
+    {
+      "id": "mv-b4d864496ec5df38",
+      "clusterId": "mv-contract-3907498-20261130",
+      "summary": "Lakers had interest in Haywood Highsmith during free agency before signing Ziaire Williams, Matisse Thybulle",
+      "claimType": "free_agent_interest",
+      "evidenceClass": "rumored",
+      "state": "unresolved",
+      "provenanceKind": "aggregation",
+      "publishedAt": "2026-11-30T18:32:39.000Z",
+      "sourceId": "outlet:yahoo-sports",
+      "sourceLabel": "Yahoo Sports",
+      "sourceUrl": "https://sports.yahoo.com/nba/articles/lakers-had-interest-haywood-highsmith-183239504.html",
+      "playerIds": [
+        "3907498",
+        "4433137"
+      ],
+      "teamIds": [
+        "13"
+      ],
+      "isOriginal": false,
+      "negotiationSpecificity": "contact"
+    },
+    {
+      "id": "mv-3beb243d0337e226",
+      "clusterId": "mv-contract-6583-20260929",
+      "summary": "ESPN Insiders Provide Clarity on Anthony Davis Landing Spot Amid Wizards Star’s Contract Extension Impasse",
+      "claimType": "extension_talks",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "cites_report",
+      "publishedAt": "2026-11-30T18:34:11.000Z",
+      "sourceId": "reporter:tim-macmahon",
+      "sourceLabel": "Basketball News, citing Tim MacMahon (ESPN)",
+      "reporterLabel": "Tim MacMahon, Brian Windhorst",
+      "sourceUrl": "https://www.basketballnews.com/news/basketballnews-nba-active-news-espn-insiders-provide-clarity-on-anthony-davis-landing-spot-amid-washington-wizards-stars-contract-extension-impasse/",
+      "playerIds": [
+        "6583"
+      ],
+      "teamIds": [
+        "27"
+      ],
+      "isOriginal": false
+    },
+    {
       "id": "mv-nba-tx-4e7ca40ab1c09a09",
       "clusterId": "mv-contract-3907387-20260904",
       "summary": "Signed guard Ben Simmons to a Contract.",
@@ -17439,7 +17696,7 @@
         "4433247"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-11-29T22:46:17.375Z"
+      "resolvedAt": "2026-12-01T12:54:55.680Z"
     },
     {
       "clusterId": "mv-trade-2990984-20260922",
@@ -17477,7 +17734,7 @@
         "3136195"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-11-29T22:46:17.375Z"
+      "resolvedAt": "2026-12-01T12:54:55.680Z"
     },
     {
       "clusterId": "mv-contract-4433629-20260930",
@@ -17495,7 +17752,7 @@
         "4395625"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-11-29T22:46:17.375Z"
+      "resolvedAt": "2026-12-01T12:54:55.680Z"
     },
     {
       "clusterId": "mv-contract-4432241-20261001",
@@ -17506,6 +17763,14 @@
       "resolvedAt": "2026-10-01T12:00:00.000Z",
       "transactionRef": "espn-tx-5e58bd3ff340c9fb",
       "suppressTradeSpeculation": false
+    },
+    {
+      "clusterId": "mv-trade-3102531-20261001",
+      "playerIds": [
+        "3102531"
+      ],
+      "outcome": "expired",
+      "resolvedAt": "2026-12-01T12:54:55.680Z"
     },
     {
       "clusterId": "mv-contract-4709138-20261002",

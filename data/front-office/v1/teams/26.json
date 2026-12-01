@@ -1,8 +1,8 @@
 {
   "meta": {
     "methodologyVersion": "p18c2-1.0",
-    "snapshotDate": "2026-11-29",
-    "retrievedAt": "2026-11-29T22:51:07.932Z",
+    "snapshotDate": "2026-12-01",
+    "retrievedAt": "2026-12-01T12:58:40.809Z",
     "sourceSet": [
       "espn-site-roster-live",
       "data/salaries/player-salaries-2000-2025.csv",
@@ -191,6 +191,29 @@
           "href": "/players/1642846"
         },
         {
+          "playerId": "1630560",
+          "playerName": "Cam Thomas",
+          "age": null,
+          "contractId": "cy-1630560-2026",
+          "contractType": "UNKNOWN",
+          "years": [
+            {
+              "contractId": "cy-1630560-2026",
+              "playerId": "1630560",
+              "franchiseId": "26",
+              "season": "2026-27",
+              "salary": 6837779,
+              "capHit": 6837779,
+              "guaranteedAmount": null,
+              "guaranteeStatus": "UNKNOWN",
+              "optionType": "UNKNOWN",
+              "source": "salary-index-carry-forward"
+            }
+          ],
+          "guaranteedTotal": null,
+          "href": "/players/1630560"
+        },
+        {
           "playerId": "1641718",
           "playerName": "Keyonte George",
           "age": null,
@@ -329,29 +352,6 @@
           "href": "/players/1628964"
         },
         {
-          "playerId": "1628396",
-          "playerName": "Tony Bradley",
-          "age": null,
-          "contractId": "cy-1628396-2026",
-          "contractType": "UNKNOWN",
-          "years": [
-            {
-              "contractId": "cy-1628396-2026",
-              "playerId": "1628396",
-              "franchiseId": "26",
-              "season": "2026-27",
-              "salary": 3204816,
-              "capHit": 3204816,
-              "guaranteedAmount": null,
-              "guaranteeStatus": "UNKNOWN",
-              "optionType": "UNKNOWN",
-              "source": "salary-index-carry-forward"
-            }
-          ],
-          "guaranteedTotal": null,
-          "href": "/players/1628396"
-        },
-        {
           "playerId": "1642271",
           "playerName": "Kyle Filipowski",
           "age": null,
@@ -470,11 +470,11 @@
       "futureCommitments": [
         {
           "season": "2026-27",
-          "totalSalaryDollars": 183985140,
+          "totalSalaryDollars": 187618103,
           "playersUnderContract": 16
         }
       ],
-      "playerSalaryCommitments": 183985140,
+      "playerSalaryCommitments": 187618103,
       "playersWithSalary": 16,
       "playersWithoutSalary": 2
     },
