@@ -3,12 +3,12 @@
     "methodologyVersion": "movement-m1-0.2+movement-rules-v2",
     "status": "NEWS_INGEST_M1",
     "season": "2026-27",
-    "snapshotDate": "2026-12-01",
+    "snapshotDate": "2026-12-02",
     "disclaimer": "Stories are sorted by rules, so some may be missed or mislabeled. Evidence scores rate the reporting, not the odds of a move.",
-    "builtAt": "2026-12-01T16:04:00.025Z",
+    "builtAt": "2026-12-02T12:48:28.835Z",
     "rosterPlayerCount": 513,
-    "headlinesScanned": 20249,
-    "latestHeadlineAt": "2026-12-01T16:01:37.000Z",
+    "headlinesScanned": 20623,
+    "latestHeadlineAt": "2026-12-02T12:47:26.000Z",
     "latestTransactionDate": "2026-11-30",
     "tradeWindowStart": "2026-06-01",
     "feeds": [
@@ -697,7 +697,7 @@
     {
       "id": "mv-trade-6442-20261001",
       "headline": "Kyrie Irving, Anthony Davis and others: trade talk",
-      "primaryClaimId": "mv-69adc0afdee2ad66",
+      "primaryClaimId": "mv-d5c39e93f167bff3",
       "claimIds": [
         "mv-d510f782fadebd47",
         "mv-62fc808e224a7baa",
@@ -761,12 +761,16 @@
         "mv-cc0e6bd76dc8a910",
         "mv-bb64bcd96972badd",
         "mv-e9e1a2a69972fa9f",
-        "mv-6c534acfb2de068e"
+        "mv-6c534acfb2de068e",
+        "mv-d5c39e93f167bff3",
+        "mv-efce30e1a09e13aa",
+        "mv-2ba49791cdf48055",
+        "mv-b64347340f21d3d9"
       ],
       "evidenceClass": "reported",
       "state": "unresolved",
       "firstSeenAt": "2026-10-01T01:04:56.000Z",
-      "lastMeaningfulAt": "2026-12-01T14:38:51.000Z",
+      "lastMeaningfulAt": "2026-12-01T23:29:00.000Z",
       "linkedPlayerIds": [
         "6442",
         "6583",
@@ -777,7 +781,8 @@
         "4277905",
         "3112335",
         "3136195",
-        "3102531"
+        "3102531",
+        "4395725"
       ],
       "linkedTeamIds": [
         "6",
@@ -792,7 +797,8 @@
         "28",
         "1",
         "12",
-        "7"
+        "7",
+        "15"
       ]
     },
     {
@@ -2203,15 +2209,16 @@
     {
       "id": "mv-trade-3032977-20261106",
       "headline": "Giannis Antetokounmpo: trade talk",
-      "primaryClaimId": "mv-87a92f3e085efd81",
+      "primaryClaimId": "mv-9d5b8e846981209d",
       "claimIds": [
         "mv-87a92f3e085efd81",
-        "mv-ab1174c1ced27883"
+        "mv-ab1174c1ced27883",
+        "mv-9d5b8e846981209d"
       ],
       "evidenceClass": "reported",
       "state": "unresolved",
       "firstSeenAt": "2026-11-06T16:00:33.000Z",
-      "lastMeaningfulAt": "2026-11-09T14:36:53.000Z",
+      "lastMeaningfulAt": "2026-12-02T00:03:53.000Z",
       "linkedPlayerIds": [
         "3032977"
       ],
@@ -2877,6 +2884,24 @@
       ],
       "linkedTeamIds": [
         "13"
+      ]
+    },
+    {
+      "id": "mv-contract-5104157-20261202",
+      "headline": "Victor Wembanyama: contract future with the Spurs",
+      "primaryClaimId": "mv-e1abd46a9de4933a",
+      "claimIds": [
+        "mv-e1abd46a9de4933a"
+      ],
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "firstSeenAt": "2026-12-02T11:45:00.000Z",
+      "lastMeaningfulAt": "2026-12-02T11:45:00.000Z",
+      "linkedPlayerIds": [
+        "5104157"
+      ],
+      "linkedTeamIds": [
+        "24"
       ]
     },
     {
@@ -16258,6 +16283,131 @@
       "isOriginal": false
     },
     {
+      "id": "mv-d5c39e93f167bff3",
+      "clusterId": "mv-trade-6442-20261001",
+      "summary": "NBA rumors: ClutchPoints insider shuts down Warriors-Mavericks Kristaps Porzingis trade report",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "original_report",
+      "publishedAt": "2026-12-01T16:56:57.000Z",
+      "sourceId": "reporter:brett-siegel",
+      "sourceLabel": "Brett Siegel (ClutchPoints)",
+      "reporterLabel": "Brett Siegel",
+      "sourceUrl": "https://clutchpoints.com/nba/nba-stories/nba-rumors-clutchpoints-insider-shuts-down-warriors-mavericks-kristaps-porzingis-trade-report",
+      "playerIds": [
+        "3102531"
+      ],
+      "teamIds": [
+        "6",
+        "9"
+      ],
+      "isOriginal": true
+    },
+    {
+      "id": "mv-efce30e1a09e13aa",
+      "clusterId": "mv-trade-6442-20261001",
+      "summary": "Warriors Tabbed for ‘Interesting’ Anthony Davis Trade",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "cites_report",
+      "publishedAt": "2026-12-01T18:26:56.000Z",
+      "sourceId": "reporter:brian-windhorst",
+      "sourceLabel": "Heavy, citing Brian Windhorst (ESPN)",
+      "reporterLabel": "Brian Windhorst",
+      "sourceUrl": "https://heavy.com/sports/nba/golden-state-warriors/warriors-tabbed-for-interesting-anthony-davis-trade/",
+      "playerIds": [
+        "6583"
+      ],
+      "teamIds": [
+        "9"
+      ],
+      "isOriginal": false,
+      "negotiationSpecificity": "contact"
+    },
+    {
+      "id": "mv-2ba49791cdf48055",
+      "clusterId": "mv-trade-6442-20261001",
+      "summary": "Warriors Rumor: Insider Provides Update on Kristaps Porzingis Trade Situation Involving 6′10″ Big Man",
+      "claimType": "trade_interest",
+      "evidenceClass": "rumored",
+      "state": "unresolved",
+      "provenanceKind": "aggregation",
+      "publishedAt": "2026-12-01T21:07:25.000Z",
+      "sourceId": "outlet:basketball-news",
+      "sourceLabel": "Basketball News",
+      "sourceUrl": "https://www.basketballnews.com/news/basketballnews-nba-active-news-golden-state-warriors-rumor-insider-provides-update-on-kristaps-porzingis-trade-situation-involving-six-feet-ten-inches-big-man-daniel-gafford/",
+      "playerIds": [
+        "3102531"
+      ],
+      "teamIds": [
+        "9"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-b64347340f21d3d9",
+      "clusterId": "mv-trade-6442-20261001",
+      "summary": "NBA Trade Rumors: Knicks ‘Showcase’ for a Deal, Anthony Davis Risk, Tyler Herro & More",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "official_statement",
+      "publishedAt": "2026-12-01T23:29:00.000Z",
+      "sourceId": "outlet:heavy",
+      "sourceLabel": "Heavy",
+      "sourceUrl": "https://heavy.com/sports/nba/portland-trail-blazers/nba-trade-rumors-knicks-showcase-for-a-deal-anthony-davis-risk-tyler-herro-more/",
+      "playerIds": [
+        "6583",
+        "4395725"
+      ],
+      "teamIds": [
+        "18"
+      ],
+      "isOriginal": true
+    },
+    {
+      "id": "mv-9d5b8e846981209d",
+      "clusterId": "mv-trade-3032977-20261106",
+      "summary": "Erik Spoelstra reveals how Heat trade has brought Giannis Antetokounmpo ‘to life’",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "official_statement",
+      "publishedAt": "2026-12-02T00:03:53.000Z",
+      "sourceId": "outlet:clutchpoints",
+      "sourceLabel": "ClutchPoints",
+      "sourceUrl": "https://clutchpoints.com/nba/miami-heat/heat-news-erik-spoelstra-reveals-how-trade-brought-giannis-antetokounmpo-to-life",
+      "playerIds": [
+        "3032977"
+      ],
+      "teamIds": [
+        "14"
+      ],
+      "isOriginal": true
+    },
+    {
+      "id": "mv-e1abd46a9de4933a",
+      "clusterId": "mv-contract-5104157-20261202",
+      "summary": "“Bank Error in Your Favor”: Blake Griffin Calls Victor Wembanyama’s $55 Million Spurs Contract “Unfair”",
+      "claimType": "contract_movement",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "official_statement",
+      "publishedAt": "2026-12-02T11:45:00.000Z",
+      "sourceId": "outlet:essentiallysports",
+      "sourceLabel": "EssentiallySports",
+      "sourceUrl": "https://www.essentiallysports.com/nba-legends-basketball-news-draft-bank-error-in-your-favor-blake-griffin-calls-victor-wembanyamas-fifty-five-million-spurs-contract-unfair/",
+      "playerIds": [
+        "5104157"
+      ],
+      "teamIds": [
+        "24"
+      ],
+      "isOriginal": true
+    },
+    {
       "id": "mv-nba-tx-4e7ca40ab1c09a09",
       "clusterId": "mv-contract-3907387-20260904",
       "summary": "Signed guard Ben Simmons to a Contract.",
@@ -17718,7 +17868,7 @@
         "4433247"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-01T16:04:00.025Z"
+      "resolvedAt": "2026-12-02T12:48:28.835Z"
     },
     {
       "clusterId": "mv-trade-2990984-20260922",
@@ -17756,7 +17906,7 @@
         "3136195"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-01T16:04:00.025Z"
+      "resolvedAt": "2026-12-02T12:48:28.835Z"
     },
     {
       "clusterId": "mv-contract-4433629-20260930",
@@ -17774,7 +17924,7 @@
         "4395625"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-01T16:04:00.025Z"
+      "resolvedAt": "2026-12-02T12:48:28.835Z"
     },
     {
       "clusterId": "mv-contract-4432241-20261001",
@@ -17792,7 +17942,7 @@
         "3102531"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-01T16:04:00.025Z"
+      "resolvedAt": "2026-12-02T12:48:28.835Z"
     },
     {
       "clusterId": "mv-contract-4701208-20261002",
@@ -17800,7 +17950,7 @@
         "4701208"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-01T16:04:00.025Z"
+      "resolvedAt": "2026-12-02T12:48:28.835Z"
     },
     {
       "clusterId": "mv-contract-4709138-20261002",
