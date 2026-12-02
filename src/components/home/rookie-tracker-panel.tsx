@@ -5,8 +5,9 @@ import { type } from "@/lib/design-system";
 import { cn } from "@/lib/utils";
 
 /**
- * Current draft-class race on the homepage (replaces contract surplus).
+ * Current draft-class race on the homepage.
  * Bundled draft-night + season-table bake only (no live ESPN on the home path).
+ * Same sports-card frost shell as Sentiment movers / Above their norm.
  */
 export async function RookieTrackerPanel() {
   const model = await getHomeRookieTracker();
@@ -15,15 +16,13 @@ export async function RookieTrackerPanel() {
     return (
       <section
         aria-label="Rookie race"
-        className="sports-card flex flex-col gap-2 p-3.5"
+        className="sports-card flex flex-col gap-3 p-4"
       >
-        <div className="flex flex-wrap items-baseline justify-between gap-2">
-          <div className="flex min-w-0 flex-col gap-0.5">
-            <h2 className={type.title}>Rookie race</h2>
-            <p className={cn(type.caption, "text-muted-foreground")}>
-              The {model.draftYear} draft class is not in the bake yet.
-            </p>
-          </div>
+        <div className="flex flex-col gap-0.5">
+          <h2 className={type.heading}>Rookie race</h2>
+          <p className={cn(type.caption, "text-muted-foreground")}>
+            The {model.draftYear} draft class is not in the bake yet.
+          </p>
         </div>
       </section>
     );
@@ -37,11 +36,11 @@ export async function RookieTrackerPanel() {
   return (
     <section
       aria-label="Rookie race"
-      className="sports-card flex flex-col gap-2 p-3.5"
+      className="sports-card flex flex-col gap-3 p-4"
     >
       <div className="flex flex-wrap items-baseline justify-between gap-2">
-        <div className="flex min-w-0 flex-col gap-0.5">
-          <h2 className={type.title}>Rookie race</h2>
+        <div className="flex flex-col gap-0.5">
+          <h2 className={type.heading}>Rookie race</h2>
           <p className={cn(type.caption, "text-muted-foreground")}>
             {description}
           </p>

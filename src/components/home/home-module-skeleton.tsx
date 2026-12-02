@@ -46,8 +46,8 @@ const HEIGHT: Record<HomeModuleId, string> = {
   "season-glance": "h-[2315px] lg:h-[1320px]",
   news: "h-[715px] lg:h-[596px]",
   "contract-showcase": "h-[420px] lg:h-[400px]",
-  /* Matches the compact secondary Rookie Race card. */
-  "rookie-tracker": "h-[300px] lg:h-[248px]",
+  /* Sports-card shell: header, chips, five sentiment-sized rows. */
+  "rookie-tracker": "h-[400px] lg:h-[340px]",
 };
 
 function Bar({ className }: { className?: string }) {
