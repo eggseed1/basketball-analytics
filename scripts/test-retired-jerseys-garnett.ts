@@ -57,7 +57,8 @@ async function main() {
   assert.deepEqual(await banners("bref:paytoga01"), [], "Gary Payton");
 
   const jordan = await getPlayerRetiredJerseys("893");
-  assert.ok(jordan.some((r) => r.teamKey === "mia" && r.honorary), "MJ Miami honorary");
+  // The Wikipedia table (our source) lists only the Bulls' #23 for Jordan; the Heat row was removed upstream.
+  assert.ok(jordan.some((r) => r.teamKey === "chi" && r.number === "23"), "MJ Chicago #23");
 
   assert.equal(retiredBannerCount("lac"), 0);
   assert.ok((retiredBannerCount("bos") ?? 0) >= 20);
