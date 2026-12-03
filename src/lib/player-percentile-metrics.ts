@@ -14,7 +14,10 @@ import { hustlePerGame } from "@/data/transformers/hustle-stats";
 import { maskUnrecordedEraStats } from "@/data/transformers/stat-eras";
 import { formatNumber, formatPct } from "@/lib/format";
 import { teamChartColor } from "@/lib/nba-brand";
-import { findSimilarForMetric } from "@/lib/player-stat-comps";
+import {
+  findMetricNeighbors,
+  findSimilarForMetric,
+} from "@/lib/player-stat-comps";
 import {
   SHEET_STAT_BY_ID,
   type PercentileCategory,
@@ -47,6 +50,11 @@ export type PercentileMetric = {
   /** Omitted on SSR slim payloads so Flight does not serialize empty arrays. */
   leagueComps?: import("@/lib/player-stat-comps").StatComp[];
   historicalComps?: import("@/lib/player-stat-comps").StatComp[];
+  /**
+   * Leaderboard window around the player on this metric (includes self).
+   * Empty on the light path until the full comps upgrade lands.
+   */
+  leagueNeighbors?: import("@/lib/player-stat-comps").StatComp[];
   interpretation: MetricInterpretation;
   showPercentile: boolean;
   showGrade: boolean;
@@ -132,6 +140,7 @@ function notQualifiedImpactMetric(
     value: 0,
     leagueComps: [],
     historicalComps: [],
+    leagueNeighbors: [],
     interpretation: "higher_is_better",
     showPercentile: false,
     showGrade: false,
@@ -168,6 +177,7 @@ export function slimPercentileMetricsForSsr(
       const {
         leagueComps: _l,
         historicalComps: _h,
+        leagueNeighbors: _n,
         series: _s,
         profileHidden: _ph,
         qualified: _q,
@@ -528,6 +538,16 @@ function buildMaskedPercentileMetrics(
           limit: 6,
           invert: opts.invert,
         });
+    const leagueNeighbors = light
+      ? []
+      : findMetricNeighbors({
+          metricId: opts.id,
+          focalPlayerId,
+          leagueRows: pool,
+          before: 2,
+          after: 2,
+          invert: opts.invert,
+        });
 
     metrics.push({
       id: opts.id,
@@ -539,6 +559,7 @@ function buildMaskedPercentileMetrics(
       series,
       leagueComps: comps.leagueComps,
       historicalComps: comps.historicalComps,
+      leagueNeighbors,
       interpretation,
       showPercentile,
       showGrade,

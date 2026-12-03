@@ -246,7 +246,7 @@ function MetricRow({
       data-qualified={notQualified ? "false" : "true"}
       aria-label={
         selected && collapseHint
-          ? `${baseLabel}. Collapse chart`
+          ? `${baseLabel}. Collapse league board`
           : baseLabel
       }
       className={cn(
@@ -363,6 +363,8 @@ type CompRowModel = {
   /** League percentile (same peer pool as the ranking). Drives the track. */
   percentile: number;
   isSelf: boolean;
+  /** 1-based league rank when rendering a neighbor board. */
+  rank?: number;
 };
 
 const VISIBLE_COMP_ROWS = 3;
@@ -495,6 +497,18 @@ function CompRow({
       )}
     >
       <div className="flex items-baseline justify-between gap-2">
+        {row.rank != null ? (
+          <span
+            className={cn(
+              type.caption,
+              "w-5 shrink-0 text-center font-bold tabular-nums",
+              row.isSelf ? "text-foreground" : "text-muted-foreground"
+            )}
+            aria-hidden
+          >
+            {row.rank}
+          </span>
+        ) : null}
         <PlayerIdentity
           playerId={row.playerId}
           name={row.playerName}
@@ -584,6 +598,103 @@ function CompRow({
           />
         </CompMarkTip>
       </div>
+    </div>
+  );
+}
+
+/**
+ * Animated league-board window under a selected percentile row.
+ * Neighbors come from the full payload; until then show a short pending note.
+ */
+function MetricNeighborExpand({
+  metric,
+  playerId,
+  playerName,
+  teamKey,
+  stints,
+  compsPending,
+}: {
+  metric: PercentileMetric;
+  playerId: string;
+  playerName: string;
+  teamKey?: string;
+  stints?: PlayerCardStint[];
+  compsPending?: boolean;
+}) {
+  const chartTheme = useChartTheme();
+  const focalColor = chartTheme.teamColor(teamKey).color;
+  const neighbors = metric.leagueNeighbors ?? [];
+  const rows: CompRowModel[] = neighbors.map((c) => ({
+    playerId: c.playerId,
+    playerName: c.playerName,
+    season: c.season,
+    teamKey: c.teamKey,
+    stints: c.stints,
+    value: c.value,
+    display: c.display,
+    delta: c.delta,
+    percentile: c.percentile,
+    rank: c.rank,
+    isSelf: c.playerId === playerId,
+  }));
+
+  // Fallback if the neighbor bake missed the focal id — still show self.
+  if (rows.length && !rows.some((r) => r.isSelf)) {
+    rows.splice(Math.min(2, rows.length), 0, {
+      playerId,
+      playerName,
+      season: "",
+      teamKey,
+      stints,
+      value: metric.value,
+      display: metric.display,
+      delta: 0,
+      percentile: metric.percentile,
+      isSelf: true,
+    });
+  }
+
+  const focalPercentile =
+    rows.find((r) => r.isSelf)?.percentile ?? metric.percentile;
+
+  return (
+    <div
+      className="mx-2 mb-2 mt-1 animate-in fade-in slide-in-from-top-1 fill-mode-both duration-300 motion-reduce:animate-none rounded-md border border-border/60 frost-surface-muted px-3 py-2.5"
+      style={{
+        borderLeftColor: focalColor,
+        borderLeftWidth: 2,
+      }}
+    >
+      <p className={cn(type.caption, "font-semibold text-foreground")}>
+        League board · {metric.label}
+      </p>
+      <p className={cn(type.caption, "text-muted-foreground")}>
+        His spot among this season&apos;s qualified peers
+      </p>
+      {rows.length === 0 ? (
+        <p className={cn(type.bodySm, "mt-2 text-muted-foreground")}>
+          {compsPending
+            ? "Loading the league board…"
+            : "No peer board for this ranking yet."}
+        </p>
+      ) : (
+        <ul data-hover-group className="mt-2 flex flex-col gap-1">
+          {rows.map((row) => (
+            <li
+              key={`${row.playerId}-${row.season}-${row.rank ?? row.isSelf}`}
+              data-hover-item
+            >
+              <CompRow
+                row={row}
+                focalName={playerName}
+                focalPercentile={focalPercentile}
+                focalDisplay={metric.display}
+                focalColor={focalColor}
+              />
+            </li>
+          ))}
+        </ul>
+      )}
     </div>
   );
 }
@@ -1189,6 +1300,9 @@ function mergePercentileMetrics(
       historicalComps: m.historicalComps?.length
         ? m.historicalComps
         : old.historicalComps,
+      leagueNeighbors: m.leagueNeighbors?.length
+        ? m.leagueNeighbors
+        : old.leagueNeighbors,
     });
   }
 
@@ -1902,123 +2016,74 @@ export function PlayerPercentilePanel({
             </p>
           ) : (
             <div className="@container">
-              <div
-                ref={setLayoutEl}
-                className={cn(
-                  "grid items-start gap-4",
-                  // Sized off the card, not the viewport: the panel sits in a
-                  // narrow column on wide screens and the bars collapsed there.
-                  "@min-[44rem]:grid-cols-[minmax(26rem,1fr)_minmax(16rem,20rem)]"
-                )}
-              >
-                <div className="relative min-w-0 overflow-hidden">
-                  {grouped.map((section) => {
-                    const selected = section.id === openSection?.id;
-                    return (
-                      <section
-                        key={section.id}
-                        role="tabpanel"
-                        aria-labelledby={`pct-tab-${section.id}`}
-                        hidden={!selected}
-                      >
-                        <ScaleLegend />
-                        {section.metrics.length === 0 ? (
-                          <p
-                            className={cn(
-                              type.bodySm,
-                              "py-4 text-muted-foreground"
-                            )}
-                          >
-                            {categoryEmptyCopy(section)}
-                          </p>
-                        ) : (
-                          <ul key={viewSeason}>
-                            {section.metrics.map((m, i) => {
-                              const isActive =
-                                selected &&
-                                active?.id === m.id &&
-                                showMetricDetail;
-                              return (
-                                <li
-                                  key={m.id}
-                                  style={{ "--i": i } as CSSProperties}
-                                  className={cn(
-                                    !isActive &&
-                                      i < section.metrics.length - 1 &&
-                                      "border-b border-dashed border-border/80"
-                                  )}
-                                >
-                                  <MetricRow
-                                    metric={m}
-                                    selected={isActive}
-                                    collapseHint={
-                                      compactLayout && showMetricDetail
-                                    }
-                                    onSelect={() => selectMetric(m.id)}
-                                  />
-                                </li>
-                              );
-                            })}
-                          </ul>
-                        )}
-                      </section>
-                    );
-                  })}
-                </div>
-
-                {showMetricDetail && active ? (
-                  <aside
-                    className="min-w-0 self-start overflow-hidden @min-[44rem]:sticky @min-[44rem]:top-4"
-                    aria-label="Metric chart and comparisons"
-                  >
-                    <div
-                      className="min-w-0 overflow-hidden rounded-md border border-border/60 frost-surface-muted p-3"
-                      style={{
-                        borderLeftColor: accent,
-                        borderLeftWidth: 2,
-                      }}
+              <div ref={setLayoutEl} className="relative min-w-0">
+                {grouped.map((section) => {
+                  const selected = section.id === openSection?.id;
+                  return (
+                    <section
+                      key={section.id}
+                      role="tabpanel"
+                      aria-labelledby={`pct-tab-${section.id}`}
+                      hidden={!selected}
                     >
-                      <div className="mb-2 flex flex-col gap-0.5 border-b border-border/50 pb-2">
-                        <span
+                      <ScaleLegend />
+                      {section.metrics.length === 0 ? (
+                        <p
                           className={cn(
-                            type.caption,
-                            "font-semibold text-foreground"
+                            type.bodySm,
+                            "py-4 text-muted-foreground"
                           )}
                         >
-                          {active.label}
-                        </span>
-                        <span
-                          className={cn(type.caption, "text-muted-foreground")}
-                        >
-                          Chart & similar players
-                          {compactLayout ? " · tap again to close" : ""}
-                        </span>
-                      </div>
-                      <CompComparePanel
-                        inline
-                        metric={active}
-                        playerId={playerId}
-                        playerName={playerName}
-                        teamKey={viewTeamKey}
-                        stints={stintsBySeason?.[viewSeason]}
-                        viewSeason={viewSeason}
-                        seasons={timeline}
-                        onSeasonSelect={commitSeason}
-                        maxOtherComps={1}
-                        visibleCompRows={2}
-                        compsPending={fullPending}
-                      />
-                    </div>
-                  </aside>
-                ) : compactLayout ? (
-                  <p className={cn(type.caption, "text-muted-foreground")}>
-                    Tap a ranking to open its chart.
+                          {categoryEmptyCopy(section)}
+                        </p>
+                      ) : (
+                        <ul key={viewSeason}>
+                          {section.metrics.map((m, i) => {
+                            const isActive =
+                              selected &&
+                              active?.id === m.id &&
+                              showMetricDetail;
+                            return (
+                              <li
+                                key={m.id}
+                                style={{ "--i": i } as CSSProperties}
+                                className={cn(
+                                  !isActive &&
+                                    i < section.metrics.length - 1 &&
+                                    "border-b border-dashed border-border/80"
+                                )}
+                              >
+                                <MetricRow
+                                  metric={m}
+                                  selected={isActive}
+                                  collapseHint={
+                                    compactLayout && showMetricDetail
+                                  }
+                                  onSelect={() => selectMetric(m.id)}
+                                />
+                                {isActive ? (
+                                  <MetricNeighborExpand
+                                    metric={m}
+                                    playerId={playerId}
+                                    playerName={playerName}
+                                    teamKey={viewTeamKey}
+                                    stints={stintsBySeason?.[viewSeason]}
+                                    compsPending={fullPending}
+                                  />
+                                ) : null}
+                              </li>
+                            );
+                          })}
+                        </ul>
+                      )}
+                    </section>
+                  );
+                })}
+                {compactLayout && !showMetricDetail ? (
+                  <p className={cn(type.caption, "mt-2 text-muted-foreground")}>
+                    Tap a ranking to see the league board around him.
                   </p>
-                ) : (
-                  <p className={cn(type.caption, "text-muted-foreground")}>
-                    Select a ranking to compare.
-                  </p>
-                )}
+                ) : null}
               </div>
             </div>
           )}

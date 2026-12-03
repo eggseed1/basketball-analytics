@@ -32,6 +32,8 @@ export type StatComp = {
   delta: number;
   /** 0-100 vs the same peer pool as the ranking (inverted when lower is better). */
   percentile: number;
+  /** 1-based leaderboard rank in the metric's qualified peer pool. */
+  rank?: number;
   /** Profile comps only — per-axis percentile gaps for "why similar". */
   axisGaps?: StatCompAxisGap[];
 };
@@ -607,6 +609,73 @@ function percentileAmongSorted(value: number, sortedPool: number[]): number {
     else hi = mid;
   }
   return (lo / sortedPool.length) * 100;
+}
+
+/**
+ * Players immediately above and below the focal on a single metric's
+ * qualified peer board (leaderboard window). Includes the focal row.
+ * `rank` is 1-based in that board (higher-is-better: 1 = best).
+ */
+export function findMetricNeighbors(options: {
+  metricId: string;
+  focalPlayerId: string;
+  leagueRows: PlayerSeason[];
+  before?: number;
+  after?: number;
+  invert?: boolean;
+}): StatComp[] {
+  const picker = METRIC_PICKERS[options.metricId];
+  if (!picker) return [];
+  const before = Math.max(0, options.before ?? 2);
+  const after = Math.max(0, options.after ?? 2);
+  const invert = Boolean(options.invert);
+
+  const grouped = new Map<string, PlayerSeason[]>();
+  for (const row of options.leagueRows) {
+    const key = `${row.playerId}|${row.season}`;
+    const list = grouped.get(key);
+    if (list) list.push(row);
+    else grouped.set(key, [row]);
+  }
+
+  const candidates = toCandidates(options.leagueRows, picker.pick);
+  if (!candidates.length) return [];
+  const sortedPool = candidates.map((c) => c.value).sort((a, b) => a - b);
+
+  // Leaderboard order: best first.
+  const ordered = [...candidates].sort((a, b) =>
+    invert
+      ? a.value - b.value || a.playerName.localeCompare(b.playerName)
+      : b.value - a.value || a.playerName.localeCompare(b.playerName)
+  );
+
+  let focalIndex = ordered.findIndex((c) => c.playerId === options.focalPlayerId);
+  if (focalIndex < 0) return [];
+
+  const start = Math.max(0, focalIndex - before);
+  const end = Math.min(ordered.length, focalIndex + after + 1);
+  const window = ordered.slice(start, end);
+
+  return window.map((c, i) => {
+    const key = `${c.playerId}|${c.season}`;
+    const stints = cardStintsForSeason(grouped.get(key) ?? [], c.season);
+    const last = stints.at(-1);
+    const raw = percentileAmongSorted(c.value, sortedPool);
+    const focal = ordered[focalIndex]!;
+    return {
+      playerId: c.playerId,
+      playerName: c.playerName,
+      season: c.season,
+      teamName: last?.teamLabel ?? c.teamName,
+      teamKey: last?.teamKey ?? c.teamKey,
+      stints: stints.length > 0 ? stints : undefined,
+      value: c.value,
+      display: picker.format(c.value),
+      delta: c.value - focal.value,
+      percentile: invert ? 100 - raw : raw,
+      rank: start + i + 1,
+    };
+  });
 }
 
 /** Closest players on a single metric (by absolute distance). */
