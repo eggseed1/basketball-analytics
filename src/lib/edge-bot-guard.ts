@@ -2,7 +2,9 @@
  * Thin-edge filters that keep scrapers off OpenNext SSR.
  *
  * 1. fake-browser — desktop Chrome/Firefox UA with no Fetch Metadata
- * 2. rsc-scrape — Next.js RSC / `_rsc` requests that are not same-origin client nav
+ * 2. rsc-scrape — Next.js RSC / `_rsc` requests that are not same-origin client
+ *    nav (Fetch Metadata, or same-origin Referer + Next router headers for
+ *    embeds that omit sec-fetch-*)
  * 3. disallowed-bot — AI training crawlers listed in robots.ts (hard 403)
  * 4. refuse-origin — cloud ASNs and non-SEO bots may use EDGE/KV hits only;
  *    cache MISS does not call OpenNext
@@ -87,10 +89,25 @@ function claimsFetchMetadataBrowser(ua: string): boolean {
   return false;
 }
 
-function isSameOriginClientNav(headers: Headers): boolean {
+function isSameOriginClientNav(url: URL, headers: Headers): boolean {
   const site = (headers.get("sec-fetch-site") ?? "").toLowerCase();
-  if (site !== "same-origin" && site !== "same-site") return false;
-  return headers.has("sec-fetch-mode") || headers.has("sec-fetch-dest");
+  if (site === "same-origin" || site === "same-site") {
+    return headers.has("sec-fetch-mode") || headers.has("sec-fetch-dest");
+  }
+  // Electron / Cursor embeds often omit Fetch Metadata on App Router soft-nav
+  // while still sending a same-origin Referer + Next RSC headers. Allow those
+  // so Career tab clicks are not 403'd as rsc-scrape.
+  if (!headers.has("next-router-state-tree") && !headers.has("next-url")) {
+    return false;
+  }
+  const referer = headers.get("referer") ?? "";
+  if (!referer) return false;
+  try {
+    const ref = new URL(referer);
+    return ref.origin === url.origin;
+  } catch {
+    return false;
+  }
 }
 
 function isRscRequest(url: URL, headers: Headers): boolean {
@@ -127,8 +144,13 @@ export function classifyEdgeRequest(input: Headers | GuardRequest): BotGuardVerd
 
   // Next client RSC navigations are cheap to forge and skip PAGE_CACHE. Only
   // same-origin browser fetches (after a real document load) should reach origin.
-  if (isRscRequest(url, headers) && !isSameOriginClientNav(headers)) {
-    return { block: true, reason: "rsc-scrape" };
+  if (isRscRequest(url, headers)) {
+    if (!isSameOriginClientNav(url, headers)) {
+      return { block: true, reason: "rsc-scrape" };
+    }
+    // Trusted soft-nav (Fetch Metadata or same-origin Referer). Do not also
+    // apply the fake-browser check — Electron omits sec-fetch-* on fetch().
+    return ALLOW;
   }
 
   if (!ua || DECLARED_AGENT.test(ua)) return ALLOW;

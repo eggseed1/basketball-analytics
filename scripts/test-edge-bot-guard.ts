@@ -92,6 +92,31 @@ assert.equal(
   classifyEdgeRequest(req("/explore/players?_rsc=abc", CHROME_145_WIN, sameOriginRsc)).block,
   false
 );
+// Electron / Cursor soft-nav: RSC + same-origin Referer, no sec-fetch-site.
+const CURSOR_ELECTRON =
+  "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Cursor/3.26.13 Chrome/148.0.7778.280 Electron/42.10.0 Safari/537.36";
+assert.equal(
+  classifyEdgeRequest(
+    req("/players/4592492?view=career", CURSOR_ELECTRON, {
+      rsc: "1",
+      "next-router-state-tree": "%5B%22%22%5D",
+      "next-url": "/players/4592492",
+      referer: "https://drbl.io/players/4592492",
+    })
+  ).block,
+  false,
+  "Electron soft-nav with same-origin Referer must reach origin"
+);
+assert.deepEqual(
+  classifyEdgeRequest(
+    req("/players/4592492?view=career", CURSOR_ELECTRON, {
+      rsc: "1",
+      "next-router-state-tree": "%5B%22%22%5D",
+    })
+  ),
+  { block: true, reason: "rsc-scrape" },
+  "RSC without Referer or Fetch Metadata stays blocked"
+);
 
 assert.equal(isSeoCrawler(GOOGLEBOT), true);
 assert.equal(isSeoCrawler(APPLEBOT), true);
