@@ -19,7 +19,7 @@ import {
 import { SentimentStorylines } from "@/components/sentiment/sentiment-storylines";
 import { SentimentTeamsBoard } from "@/components/sentiment/sentiment-teams-board";
 import { TrackedPlayersBoard } from "@/components/sentiment/tracked-players-board";
-import { computeSentimentMovers } from "@/sentiment/movers";
+import { computeSentimentMovers, moverDeltaLabel } from "@/sentiment/movers";
 import type {
   LeagueSentimentFeed,
   SentimentMoverRow,
@@ -30,11 +30,6 @@ import { type, textLinkClassName } from "@/lib/design-system";
 import { cn } from "@/lib/utils";
 
 export type SentimentView = "league" | "overrated" | "players" | "teams" | "headlines";
-
-function moverPts(delta: number) {
-  const pts = Math.round(Math.abs(delta) * 50);
-  return delta > 0 ? `+${pts}` : `−${pts}`;
-}
 
 function MoverColumn({
   title,
@@ -81,7 +76,7 @@ function MoverColumn({
                   tone === "up" ? "text-delta-up" : "text-delta-down"
                 )}
               >
-                {moverPts(row.delta)}
+                {moverDeltaLabel(row.delta)}
               </span>
             </Link>
           </li>
@@ -91,7 +86,7 @@ function MoverColumn({
   );
 }
 
-/** Week-over-week fan tone, under the disagreement board. */
+/** Fan tone vs prior window, under the disagreement board. */
 async function SentimentWeekMovers({
   players,
   className,
@@ -102,16 +97,15 @@ async function SentimentWeekMovers({
   const t = await getTranslations("Sentiment");
   const { risers, fallers } = computeSentimentMovers(
     players
-      .filter((row) => row.fan && row.series?.fan && row.series.fan.length >= 2)
+      .filter((row) => row.fan && row.fan.priorScore != null)
       .map((row) => ({
         playerIds: [row.playerId],
         displayName: row.displayName,
         teamKey: row.teamKey,
         window: row.window,
         fan: row.fan,
-        series: row.series,
       })),
-    { limit: 3, lookbackDays: 7 }
+    { limit: 3 }
   );
   if (risers.length + fallers.length < 2) return null;
   const sample = risers[0] ?? fallers[0];
@@ -120,7 +114,7 @@ async function SentimentWeekMovers({
     <section className={cn("sports-card flex flex-col gap-3 p-4 sm:p-5", className)}>
       <div className="flex flex-col gap-1">
         <div className="flex flex-wrap items-center gap-2">
-          <h2 className={type.heading}>Fan mood this week</h2>
+          <h2 className={type.heading}>Fan mood movers</h2>
           {sample ? (
             <LaneOriginTag lane={{ origin: sample.origin, asOf: sample.asOf, mentionVolume: 0 }} />
           ) : null}

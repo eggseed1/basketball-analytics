@@ -609,7 +609,7 @@
     "subtitleDefault": "How fans and media talk about players and teams. The two are shown side by side, never merged into one number.",
     "subtitleOverrated": "Who the talk runs ahead of or behind, measured against last season's production, and who gets called overrated or underrated by name.",
     "fanMoodWeek": "Fan mood this week",
-    "fanMoodWeekBlurb": "Who warmed up or cooled off over the last 7 days. The number is the change in fan tone, in percentage points.",
+    "fanMoodWeekBlurb": "Who warmed up or cooled off versus the prior window. The number is the change in fan tone, in percentage points.",
     "warmer": "Warmer",
     "cooler": "Cooler",
     "fanLabel": "Fan {score}",

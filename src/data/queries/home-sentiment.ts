@@ -16,25 +16,15 @@ export type SentimentMoversBoard = {
   fallers: SentimentMoverRow[];
 };
 
+/**
+ * Homepage movers board. Always recomputes from player lanes so a code-only
+ * methodology change (priorScore + volume floors) ships without waiting for
+ * the next nightly snapshot bake.
+ */
 export const getSentimentMoversBoard = cache(
   async (limit = 4, lookbackDays = 7): Promise<SentimentMoversBoard | null> => {
     const snapshot = await loadSentimentSnapshot();
     if (!snapshot?.players.length) return null;
-
-    const precomputed = snapshot.meta.movers;
-    if (
-      precomputed &&
-      precomputed.lookbackDays === lookbackDays &&
-      precomputed.risers.length + precomputed.fallers.length > 0
-    ) {
-      return {
-        season: snapshot.meta.season,
-        window: precomputed.window,
-        disclaimer: snapshot.meta.disclaimer,
-        risers: precomputed.risers.slice(0, limit),
-        fallers: precomputed.fallers.slice(0, limit),
-      };
-    }
 
     const { risers, fallers } = computeSentimentMovers(snapshot.players, {
       limit,
@@ -45,7 +35,7 @@ export const getSentimentMoversBoard = cache(
 
     return {
       season: snapshot.meta.season,
-      window: snapshot.league?.window ?? `${lookbackDays}d`,
+      window: snapshot.league?.window ?? snapshot.meta.movers?.window ?? `${lookbackDays}d`,
       disclaimer: snapshot.meta.disclaimer,
       risers,
       fallers,

@@ -7,14 +7,10 @@ import { getSentimentMoversBoard } from "@/data/queries/home-sentiment";
 import { SectionLink } from "@/components/ui/section-link";
 import { type } from "@/lib/design-system";
 import { cn } from "@/lib/utils";
+import { moverDeltaLabel } from "@/sentiment/movers";
 
 function scorePct(score: number) {
   return `${Math.round(((score + 1) / 2) * 100)}%`;
-}
-
-function deltaLabel(delta: number) {
-  const pts = Math.round(Math.abs(delta) * 50);
-  return delta > 0 ? `+${pts}` : `−${pts}`;
 }
 
 function MoverList({
@@ -74,7 +70,7 @@ function MoverList({
                   toneClass
                 )}
               >
-                {deltaLabel(row.delta)}
+                {moverDeltaLabel(row.delta)}
               </span>
             </Link>
           </li>
@@ -100,7 +96,7 @@ export async function SentimentMoversPanel() {
             ) : null}
           </div>
           <p className={cn(type.caption, "text-muted-foreground")}>
-            {board.season} · fan mood · change over {board.window}, in percentage points
+            {board.season} · fan mood · vs prior window, in percentage points
           </p>
         </div>
         <SectionLink href="/sentiment">League board</SectionLink>
