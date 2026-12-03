@@ -4,17 +4,51 @@ import type {
 } from "@/sentiment/curated-types";
 import { sentimentPlayerLabel } from "@/sentiment/player-label";
 
+/** Current-window mentions required before a player can be a mover. */
+export const MOVER_MIN_VOLUME = 20;
+
+/**
+ * Shrinkage strength: shrunk = raw * n / (n + k).
+ * At n = k the delta is halved; large-n players keep nearly full signal.
+ */
+export const MOVER_SHRINK_K = 20;
+
+/** Drop near-flat deltas after shrinkage (score units, −1…1). */
+export const MOVER_MIN_ABS_DELTA = 0.05;
+
+/** Cap for UI percentage-point labels (|delta| * 50). */
+export const MOVER_DISPLAY_CAP_PTS = 60;
+
+function round2(n: number): number {
+  return Math.round(n * 100) / 100;
+}
+
+/**
+ * Fan mood change vs the prior equal-length window (lane.priorScore).
+ * Series first/last endpoints are too noisy for homepage movers.
+ */
 export function fanSentimentDelta(
   profile: PlayerSentimentProfile,
-  lookbackDays: number
+  _lookbackDays?: number
 ): number | null {
-  const series = profile.series?.fan;
-  if (!series || series.length < 2) return null;
-  const window = series.slice(-lookbackDays);
-  if (window.length < 2) return null;
-  const first = window[0]!.score;
-  const last = window[window.length - 1]!.score;
-  return Math.round((last - first) * 100) / 100;
+  const fan = profile.fan;
+  if (!fan || fan.priorScore == null) return null;
+  if (fan.mentionVolume < MOVER_MIN_VOLUME) return null;
+
+  const raw = fan.score - fan.priorScore;
+  const n = fan.mentionVolume;
+  const shrunk = raw * (n / (n + MOVER_SHRINK_K));
+  if (Math.abs(shrunk) < MOVER_MIN_ABS_DELTA) return null;
+  return round2(shrunk);
+}
+
+/** Percentage-point label for a mover delta, capped so outliers don't dominate. */
+export function moverDeltaLabel(delta: number): string {
+  const pts = Math.min(
+    MOVER_DISPLAY_CAP_PTS,
+    Math.round(Math.abs(delta) * 50)
+  );
+  return delta > 0 ? `+${pts}` : `−${pts}`;
 }
 
 export function toSentimentMoverRow(
@@ -40,11 +74,10 @@ export function computeSentimentMovers(
   options?: { limit?: number; lookbackDays?: number }
 ): { risers: SentimentMoverRow[]; fallers: SentimentMoverRow[] } {
   const limit = options?.limit ?? 4;
-  const lookbackDays = options?.lookbackDays ?? 7;
   const scored: SentimentMoverRow[] = [];
 
   for (const profile of profiles) {
-    const delta = fanSentimentDelta(profile, lookbackDays);
+    const delta = fanSentimentDelta(profile, options?.lookbackDays);
     if (delta == null || delta === 0) continue;
     const row = toSentimentMoverRow(profile, delta);
     if (row) scored.push(row);
