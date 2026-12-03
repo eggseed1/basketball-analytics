@@ -79,12 +79,42 @@ function cloudflareAssets(): AssetsFetcher | null {
   return cloudflareEnv()?.ASSETS ?? null;
 }
 
+/** Per ASSETS/R2 read. Hanging bucket.get was stalling Career soft-nav. */
+const GAME_LOG_IO_MS = 800;
+
+function abortAfter(ms: number): AbortSignal {
+  try {
+    return AbortSignal.timeout(ms);
+  } catch {
+    const controller = new AbortController();
+    setTimeout(() => controller.abort(), ms);
+    return controller.signal;
+  }
+}
+
+async function raceTimeout<T>(promise: Promise<T>, ms: number): Promise<T | null> {
+  let timer: ReturnType<typeof setTimeout> | undefined;
+  try {
+    return await Promise.race([
+      promise,
+      new Promise<null>((resolve) => {
+        timer = setTimeout(() => resolve(null), ms);
+      }),
+    ]);
+  } catch {
+    return null;
+  } finally {
+    if (timer) clearTimeout(timer);
+  }
+}
+
 async function bucketJson<T>(key: string): Promise<T | null> {
   try {
     const bucket = cloudflareEnv()?.PLAYER_GAME_LOGS;
     if (!bucket) return null;
-    const object = await bucket.get(key);
-    return object ? await object.json<T>() : null;
+    const object = await raceTimeout(bucket.get(key), GAME_LOG_IO_MS);
+    if (!object) return null;
+    return await raceTimeout(object.json<T>(), GAME_LOG_IO_MS);
   } catch {
     return null;
   }
@@ -144,9 +174,15 @@ async function fetchGameLogAsset(
   try {
     const assets = cloudflareAssets();
     if (!assets) return [];
-    const response = await assets.fetch(`https://assets.local${pathname}`);
+    const response = await assets.fetch(`https://assets.local${pathname}`, {
+      signal: abortAfter(GAME_LOG_IO_MS),
+    });
     if (!response.ok) return [];
-    const json = (await response.json()) as GameLogAssetFile;
+    const json = (await raceTimeout(
+      response.json() as Promise<GameLogAssetFile>,
+      GAME_LOG_IO_MS
+    )) as GameLogAssetFile | null;
+    if (!json) return [];
     return normalizeGames(json.games);
   } catch {
     return [];
@@ -192,11 +228,15 @@ async function assetManifest(): Promise<GameLogManifest | null> {
     const assets = cloudflareAssets();
     if (!assets) return null;
     const response = await assets.fetch(
-      "https://assets.local/runtime/player-game-logs/manifest.json"
+      "https://assets.local/runtime/player-game-logs/manifest.json",
+      { signal: abortAfter(GAME_LOG_IO_MS) }
     );
     if (response.status === 404) return {};
     if (!response.ok) return null;
-    return (await response.json()) as GameLogManifest;
+    return (await raceTimeout(
+      response.json() as Promise<GameLogManifest>,
+      GAME_LOG_IO_MS
+    )) as GameLogManifest | null;
   } catch {
     return null;
   }

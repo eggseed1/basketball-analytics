@@ -1,3 +1,5 @@
+import { Suspense } from "react";
+
 import { careerProductionIndex, dedupeCareerSeasons } from "@/analytics/career-resume";
 import {
   PlayerCareerBoard,
@@ -6,6 +8,7 @@ import {
 import { getPlayerPlayoffCareerSeasons } from "@/data/queries";
 import { enrichPlayerCareerAdvancedCached } from "@/data/queries/request-cache";
 import { hasValidDrblEstimate } from "@/data/queries/percentiles";
+import type { CompactPlayerGameLogRow } from "@/data/history/player-game-log";
 import type { PlayerSeason } from "@/data/types";
 import { type PlayerSeasonKind } from "@/lib/player-destination";
 import {
@@ -116,6 +119,56 @@ function hasWar1(rows: PlayerSeason[]) {
   );
 }
 
+type CareerBoardProps = {
+  playerId: string;
+  season: string;
+  seasonType: PlayerSeasonKind;
+  rows: CareerBoardRow[];
+  compareSeason: string;
+  teamKey?: string | null;
+  fromHistory?: boolean;
+  themeMode?: ThemeMode;
+  hideTitle?: boolean;
+  initialMetric?: "darko" | "war1" | "ppg" | "apg" | "rpg" | "ts" | "usg";
+  showFilters?: boolean;
+};
+
+function CareerBoardShell({
+  gameLogs,
+  chart,
+  ...rest
+}: CareerBoardProps & {
+  gameLogs: CompactPlayerGameLogRow[];
+  chart: "seasons" | "games";
+}) {
+  return (
+    <PlayerCareerBoard
+      key={`${rest.playerId}:${rest.seasonType}`}
+      {...rest}
+      gameLogs={gameLogs}
+      chart={chart}
+    />
+  );
+}
+
+/** Second-pass board once budgeted game logs resolve (nested Suspense). */
+async function PlayerCareerBoardWithGameLogs({
+  seasons,
+  ...rest
+}: CareerBoardProps & { seasons: string[] }) {
+  const { loadCareerGameLogs } = await import("@/lib/career-game-logs");
+  const gameLogs = await loadCareerGameLogs(rest.playerId, seasons).catch(
+    () => []
+  );
+  return (
+    <CareerBoardShell
+      {...rest}
+      chart={gameLogs.length > 0 ? "games" : "seasons"}
+      gameLogs={gameLogs}
+    />
+  );
+}
+
 export async function PlayerCareerIsland({
   playerId,
   season,
@@ -147,12 +200,17 @@ export async function PlayerCareerIsland({
   // (PTS only, no DARKO/WAR1 chips) when later game-log fan-out tripped CF limits.
   let source = career;
   try {
-    source =
-      seasonType === "playoffs"
-        ? await getPlayerPlayoffCareerSeasons(playerId).catch(() => career)
-        : await enrichPlayerCareerAdvancedCached(playerId, career).catch(
-            () => career
-          );
+    if (seasonType === "playoffs") {
+      source = await getPlayerPlayoffCareerSeasons(playerId).catch(() => career);
+    } else if (hasDarko(career) && hasWar1(career)) {
+      // Overview (and other callers) may already have attached impact — skip
+      // a second budgeted enrich on Career soft-nav.
+      source = career;
+    } else {
+      source = await enrichPlayerCareerAdvancedCached(playerId, career).catch(
+        () => career
+      );
+    }
   } catch {
     source = career;
   }
@@ -193,35 +251,42 @@ export async function PlayerCareerIsland({
   const seasons = rows.map((row) => row.season);
   const compare = pickCompare(seasons, season, compareSeason);
   const recent = [...rows].sort((a, b) => b.season.localeCompare(a.season));
-  const { loadCareerGameLogs } = await import("@/lib/career-game-logs");
-  // Games is the default career view; seasons mode skips the bake lookup.
-  const gameLogs =
-    chart === "games"
-      ? await loadCareerGameLogs(
-          playerId,
-          recent.map((row) => row.season)
-        ).catch(() => [])
-      : [];
   const preferDarko =
     initialMetric ??
     (rows.some((row) => row.darko != null) ? "darko" : undefined);
 
+  const boardProps: CareerBoardProps = {
+    playerId,
+    season,
+    seasonType,
+    rows,
+    compareSeason: compare,
+    teamKey,
+    fromHistory,
+    themeMode,
+    hideTitle,
+    initialMetric: preferDarko,
+    showFilters,
+  };
+
+  // Seasons-only: no bake lookup.
+  if (chart !== "games") {
+    return <CareerBoardShell {...boardProps} chart="seasons" gameLogs={[]} />;
+  }
+
+  // Paint the seasons board immediately; upgrade to game dots in a nested
+  // Suspense so soft-nav to Career is not blocked on ASSETS/R2 fan-out.
+  const recentSeasons = recent.map((row) => row.season);
   return (
-    <PlayerCareerBoard
-      key={`${playerId}:${seasonType}`}
-      playerId={playerId}
-      season={season}
-      seasonType={seasonType}
-      rows={rows}
-      compareSeason={compare}
-      teamKey={teamKey}
-      fromHistory={fromHistory}
-      themeMode={themeMode}
-      gameLogs={gameLogs}
-      chart={chart}
-      hideTitle={hideTitle}
-      initialMetric={preferDarko}
-      showFilters={showFilters}
-    />
+    <Suspense
+      fallback={
+        <CareerBoardShell {...boardProps} chart="seasons" gameLogs={[]} />
+      }
+    >
+      <PlayerCareerBoardWithGameLogs
+        {...boardProps}
+        seasons={recentSeasons}
+      />
+    </Suspense>
   );
 }
