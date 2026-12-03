@@ -1,8 +1,8 @@
 {
   "meta": {
     "methodologyVersion": "p18c2-1.0",
-    "snapshotDate": "2026-12-02",
-    "retrievedAt": "2026-12-02T12:58:18.935Z",
+    "snapshotDate": "2026-12-03",
+    "retrievedAt": "2026-12-03T13:09:09.903Z",
     "sourceSet": [
       "espn-site-roster-live",
       "data/salaries/player-salaries-2000-2025.csv",
@@ -11,7 +11,7 @@
       "src/data/runtime/bref-team-contracts-snapshot.json",
       "data/cba/league-cap-seasons.json"
     ],
-    "sourceHash": "fb366ac8a71ac8d543e5f40cbd8783762bb9a00c49e8a5679d3d5915ddee129e",
+    "sourceHash": "4c6f64a9611eba6df18e1571ded967b11ce4979c812c762f64ad5a1adc889f35",
     "status": "VALIDATED",
     "season": "2026-27",
     "seasonStartYear": 2026

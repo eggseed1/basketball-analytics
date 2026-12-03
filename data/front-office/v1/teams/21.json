@@ -1,8 +1,8 @@
 {
   "meta": {
     "methodologyVersion": "p18c2-1.0",
-    "snapshotDate": "2026-12-02",
-    "retrievedAt": "2026-12-02T12:58:18.935Z",
+    "snapshotDate": "2026-12-03",
+    "retrievedAt": "2026-12-03T13:09:09.903Z",
     "sourceSet": [
       "espn-site-roster-live",
       "data/salaries/player-salaries-2000-2025.csv",
@@ -11,7 +11,7 @@
       "src/data/runtime/bref-team-contracts-snapshot.json",
       "data/cba/league-cap-seasons.json"
     ],
-    "sourceHash": "fb366ac8a71ac8d543e5f40cbd8783762bb9a00c49e8a5679d3d5915ddee129e",
+    "sourceHash": "4c6f64a9611eba6df18e1571ded967b11ce4979c812c762f64ad5a1adc889f35",
     "status": "VALIDATED",
     "season": "2026-27",
     "seasonStartYear": 2026
@@ -76,19 +76,19 @@
           "href": "/players/1626164"
         },
         {
-          "playerId": "1630224",
-          "playerName": "Jalen Green",
+          "playerId": "1627749",
+          "playerName": "Dejounte Murray",
           "age": null,
-          "contractId": "cy-1630224-2026",
+          "contractId": "cy-1627749-2026",
           "contractType": "UNKNOWN",
           "years": [
             {
-              "contractId": "cy-1630224-2026",
-              "playerId": "1630224",
+              "contractId": "cy-1627749-2026",
+              "playerId": "1627749",
               "franchiseId": "21",
               "season": "2026-27",
-              "salary": 36251166,
-              "capHit": 36251166,
+              "salary": 32785071,
+              "capHit": 32785071,
               "guaranteedAmount": null,
               "guaranteeStatus": "UNKNOWN",
               "optionType": "UNKNOWN",
@@ -96,7 +96,7 @@
             }
           ],
           "guaranteedTotal": null,
-          "href": "/players/1630224"
+          "href": "/players/1627749"
         },
         {
           "playerId": "1628970",
@@ -447,11 +447,11 @@
       "futureCommitments": [
         {
           "season": "2026-27",
-          "totalSalaryDollars": 192658515,
+          "totalSalaryDollars": 189192420,
           "playersUnderContract": 16
         }
       ],
-      "playerSalaryCommitments": 192658515,
+      "playerSalaryCommitments": 189192420,
       "playersWithSalary": 16,
       "playersWithoutSalary": 1
     },

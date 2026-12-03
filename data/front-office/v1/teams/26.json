@@ -1,8 +1,8 @@
 {
   "meta": {
     "methodologyVersion": "p18c2-1.0",
-    "snapshotDate": "2026-12-02",
-    "retrievedAt": "2026-12-02T12:58:18.935Z",
+    "snapshotDate": "2026-12-03",
+    "retrievedAt": "2026-12-03T13:09:09.903Z",
     "sourceSet": [
       "espn-site-roster-live",
       "data/salaries/player-salaries-2000-2025.csv",
@@ -11,7 +11,7 @@
       "src/data/runtime/bref-team-contracts-snapshot.json",
       "data/cba/league-cap-seasons.json"
     ],
-    "sourceHash": "fb366ac8a71ac8d543e5f40cbd8783762bb9a00c49e8a5679d3d5915ddee129e",
+    "sourceHash": "4c6f64a9611eba6df18e1571ded967b11ce4979c812c762f64ad5a1adc889f35",
     "status": "VALIDATED",
     "season": "2026-27",
     "seasonStartYear": 2026
@@ -189,29 +189,6 @@
           ],
           "guaranteedTotal": null,
           "href": "/players/1642846"
-        },
-        {
-          "playerId": "1630560",
-          "playerName": "Cam Thomas",
-          "age": null,
-          "contractId": "cy-1630560-2026",
-          "contractType": "UNKNOWN",
-          "years": [
-            {
-              "contractId": "cy-1630560-2026",
-              "playerId": "1630560",
-              "franchiseId": "26",
-              "season": "2026-27",
-              "salary": 6837779,
-              "capHit": 6837779,
-              "guaranteedAmount": null,
-              "guaranteeStatus": "UNKNOWN",
-              "optionType": "UNKNOWN",
-              "source": "salary-index-carry-forward"
-            }
-          ],
-          "guaranteedTotal": null,
-          "href": "/players/1630560"
         },
         {
           "playerId": "1641718",
@@ -398,6 +375,29 @@
           "href": "/players/1642268"
         },
         {
+          "playerId": "1630560",
+          "playerName": "Cam Thomas",
+          "age": null,
+          "contractId": "cy-1630560-2026",
+          "contractType": "UNKNOWN",
+          "years": [
+            {
+              "contractId": "cy-1630560-2026",
+              "playerId": "1630560",
+              "franchiseId": "26",
+              "season": "2026-27",
+              "salary": 2175301,
+              "capHit": 2175301,
+              "guaranteedAmount": null,
+              "guaranteeStatus": "UNKNOWN",
+              "optionType": "UNKNOWN",
+              "source": "salary-index"
+            }
+          ],
+          "guaranteedTotal": null,
+          "href": "/players/1630560"
+        },
+        {
           "playerId": "1631127",
           "playerName": "Harrison Ingram",
           "age": null,
@@ -470,11 +470,11 @@
       "futureCommitments": [
         {
           "season": "2026-27",
-          "totalSalaryDollars": 187618103,
+          "totalSalaryDollars": 182955625,
           "playersUnderContract": 16
         }
       ],
-      "playerSalaryCommitments": 187618103,
+      "playerSalaryCommitments": 182955625,
       "playersWithSalary": 16,
       "playersWithoutSalary": 2
     },

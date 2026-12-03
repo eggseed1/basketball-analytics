@@ -3,13 +3,13 @@
     "methodologyVersion": "movement-m1-0.2+movement-rules-v2",
     "status": "NEWS_INGEST_M1",
     "season": "2026-27",
-    "snapshotDate": "2026-12-02",
+    "snapshotDate": "2026-12-03",
     "disclaimer": "Stories are sorted by rules, so some may be missed or mislabeled. Evidence scores rate the reporting, not the odds of a move.",
-    "builtAt": "2026-12-02T12:48:28.835Z",
+    "builtAt": "2026-12-03T12:58:26.556Z",
     "rosterPlayerCount": 513,
-    "headlinesScanned": 20623,
-    "latestHeadlineAt": "2026-12-02T12:47:26.000Z",
-    "latestTransactionDate": "2026-11-30",
+    "headlinesScanned": 21052,
+    "latestHeadlineAt": "2026-12-03T12:34:20.000Z",
+    "latestTransactionDate": "2026-12-02",
     "tradeWindowStart": "2026-06-01",
     "feeds": [
       "Basketball News",
@@ -68,7 +68,7 @@
     },
     "outlet:the-athletic": {
       "label": "The Athletic",
-      "credibility": 24
+      "credibility": 12
     },
     "outlet:sportsnaut": {
       "label": "Sportsnaut",
@@ -100,11 +100,11 @@
     },
     "outlet:talkbasket": {
       "label": "TalkBasket",
-      "credibility": 16
+      "credibility": 12
     },
     "outlet:clutchpoints": {
       "label": "ClutchPoints",
-      "credibility": 16
+      "credibility": 12
     },
     "reporter:fred-katz": {
       "label": "Fred Katz (The Athletic)",
@@ -116,7 +116,7 @@
     },
     "outlet:heavy": {
       "label": "Heavy",
-      "credibility": 16
+      "credibility": 12
     },
     "reporter:malika-andrews": {
       "label": "Malika Andrews (ESPN)",
@@ -256,6 +256,14 @@
     },
     "reporter:marc-j-spears": {
       "label": "Marc J. Spears (ESPN)",
+      "credibility": 18
+    },
+    "reporter:anthony-davis-joel-embiid": {
+      "label": "Anthony Davis-Joel Embiid (ESPN)",
+      "credibility": 18
+    },
+    "reporter:shams-charania-phoenix": {
+      "label": "Shams Charania. Phoenix (ESPN)",
       "credibility": 18
     },
     "ledger:nba-player-movement": {
@@ -765,12 +773,14 @@
         "mv-d5c39e93f167bff3",
         "mv-efce30e1a09e13aa",
         "mv-2ba49791cdf48055",
-        "mv-b64347340f21d3d9"
+        "mv-b64347340f21d3d9",
+        "mv-60443b42b185d8ca",
+        "mv-5170ec02a5e2bc13"
       ],
       "evidenceClass": "reported",
       "state": "unresolved",
       "firstSeenAt": "2026-10-01T01:04:56.000Z",
-      "lastMeaningfulAt": "2026-12-01T23:29:00.000Z",
+      "lastMeaningfulAt": "2026-12-03T10:24:49.000Z",
       "linkedPlayerIds": [
         "6442",
         "6583",
@@ -782,7 +792,8 @@
         "3112335",
         "3136195",
         "3102531",
-        "4395725"
+        "4395725",
+        "3059318"
       ],
       "linkedTeamIds": [
         "6",
@@ -797,6 +808,8 @@
         "28",
         "1",
         "12",
+        "20",
+        "21",
         "7",
         "15"
       ]
@@ -1060,7 +1073,7 @@
     },
     {
       "id": "mv-contract-4683692-20261006",
-      "headline": "Cason Wallace, Karl-Anthony Towns and others: extension talks",
+      "headline": "Cason Wallace, Karl-Anthony Towns and others: contract talks with the Knicks",
       "primaryClaimId": "mv-abb18f46843d904e",
       "claimIds": [
         "mv-d46db2f4a349df07",
@@ -1107,6 +1120,10 @@
         "mv-f42db6e154a2193d",
         "mv-af1ac21a3d60fd3f",
         "mv-e083f1181cb605df",
+        "mv-d194d41e4d28edd3",
+        "mv-961e4debf02695d5",
+        "mv-047fbd2024a280ef",
+        "mv-0ade9d1b9c3c52d1",
         "mv-espn-tx-34855363e48984d2"
       ],
       "evidenceClass": "reported",
@@ -1117,12 +1134,14 @@
         "4683692",
         "3136195",
         "3062679",
-        "4431823"
+        "4431823",
+        "3112335"
       ],
       "linkedTeamIds": [
         "25",
         "18",
-        "6"
+        "6",
+        "7"
       ]
     },
     {
@@ -1410,12 +1429,13 @@
         "mv-1f5ec9b412e7c63d",
         "mv-343d67c872f59777",
         "mv-ced8dafb21f99fef",
-        "mv-950c2977b62c16cd"
+        "mv-950c2977b62c16cd",
+        "mv-711b218e94840dbf"
       ],
       "evidenceClass": "reported",
       "state": "unresolved",
       "firstSeenAt": "2026-10-13T01:41:37.000Z",
-      "lastMeaningfulAt": "2026-11-26T20:15:54.000Z",
+      "lastMeaningfulAt": "2026-12-02T20:00:00.000Z",
       "linkedPlayerIds": [
         "4432816",
         "3064514",
@@ -1954,7 +1974,8 @@
         "29",
         "23",
         "21",
-        "14"
+        "14",
+        "3"
       ]
     },
     {
@@ -1990,7 +2011,8 @@
         "4437244"
       ],
       "linkedTeamIds": [
-        "21"
+        "21",
+        "3"
       ]
     },
     {
@@ -2300,6 +2322,14 @@
             "teamName": "Kings",
             "receives": []
           }
+        ],
+        "unconfirmed": [
+          {
+            "label": "draft consideration",
+            "nonPlayer": true,
+            "claimedByTeamId": "25",
+            "toTeamId": "23"
+          }
         ]
       }
     },
@@ -2413,7 +2443,7 @@
     {
       "id": "mv-trade-3907497-20261113",
       "headline": "Dejounte Murray, Jalen Green and others: trade talk",
-      "primaryClaimId": "mv-cfc05e78cc442324",
+      "primaryClaimId": "mv-d5a8e2cd51240b53",
       "claimIds": [
         "mv-465caecedfd1e76e",
         "mv-86bdca03ebff5bd2",
@@ -2459,18 +2489,34 @@
         "mv-ba77db0b5c05fef5",
         "mv-20974beded2d9986",
         "mv-ca758b2ad19cf769",
-        "mv-cfc05e78cc442324"
+        "mv-cfc05e78cc442324",
+        "mv-dbd901176d5ad021",
+        "mv-623addad2090bc32",
+        "mv-37530d47a4443063",
+        "mv-53965c680eaf5bc4",
+        "mv-774855a5e73ce308",
+        "mv-1d507625fffa02ba",
+        "mv-b25bc484d6a737b9",
+        "mv-8004e0772e1a82b4",
+        "mv-b307020e714cbc85",
+        "mv-52cec1c6c2384d6c",
+        "mv-7abab4b8e5c8d33d",
+        "mv-7cd76aa28affcba8",
+        "mv-8f134fa4155c6d28",
+        "mv-9cb215b813264bd0",
+        "mv-d5a8e2cd51240b53"
       ],
       "evidenceClass": "reported",
       "state": "unresolved",
       "firstSeenAt": "2026-11-13T19:54:42.000Z",
-      "lastMeaningfulAt": "2026-11-26T19:49:33.000Z",
+      "lastMeaningfulAt": "2026-12-03T11:50:00.000Z",
       "linkedPlayerIds": [
         "3907497",
         "4437244",
         "4395628",
         "4397688",
-        "6442"
+        "6442",
+        "3136193"
       ],
       "linkedTeamIds": [
         "3",
@@ -16408,6 +16454,485 @@
       "isOriginal": true
     },
     {
+      "id": "mv-d194d41e4d28edd3",
+      "clusterId": "mv-contract-4683692-20261006",
+      "summary": "Knicks rumors: Stephen A. Smith claims James Dolan did pettiest thing possible with Karl-Anthony Towns’ contract talks over declined White House visit",
+      "claimType": "extension_talks",
+      "evidenceClass": "rumored",
+      "state": "unresolved",
+      "provenanceKind": "aggregation",
+      "publishedAt": "2026-12-02T15:51:19.000Z",
+      "sourceId": "outlet:clutchpoints",
+      "sourceLabel": "ClutchPoints",
+      "sourceUrl": "https://clutchpoints.com/nba/new-york-knicks/knicks-rumors-stephen-a-smith-james-dolan-pettiest-thing-karl-anthony-towns-contract-talks-declined-white-house-visit",
+      "playerIds": [
+        "3136195"
+      ],
+      "teamIds": [
+        "18"
+      ],
+      "isOriginal": false,
+      "negotiationSpecificity": "active_talks"
+    },
+    {
+      "id": "mv-60443b42b185d8ca",
+      "clusterId": "mv-trade-6442-20261001",
+      "summary": "ESPN’s Anthony Davis-Joel Embiid Trade Idea Comes With Major Risks For The 76ers",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "cites_report",
+      "publishedAt": "2026-12-02T17:06:16.000Z",
+      "sourceId": "reporter:anthony-davis-joel-embiid",
+      "sourceLabel": "Fadeaway World, citing Anthony Davis-Joel Embiid (ESPN)",
+      "reporterLabel": "Anthony Davis-Joel Embiid",
+      "sourceUrl": "https://fadeawayworld.net/nba-trade-rumors/espns-anthony-davis-joel-embiid-trade-idea-comes-with-major-risks-for-the-76ers",
+      "playerIds": [
+        "6583",
+        "3059318"
+      ],
+      "teamIds": [
+        "20"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-961e4debf02695d5",
+      "clusterId": "mv-contract-4683692-20261006",
+      "summary": "Jon Wallace: Nuggets Not Concerned About Jokic’s Contract Situation",
+      "claimType": "contract_movement",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "cites_report",
+      "publishedAt": "2026-12-02T18:08:50.000Z",
+      "sourceId": "reporter:anthony-slater",
+      "sourceLabel": "Hoops Rumors, citing Anthony Slater (ESPN)",
+      "reporterLabel": "Anthony Slater",
+      "sourceUrl": "https://www.hoopsrumors.com/2026/12/jon-wallace-nuggets-not-concerned-about-jokics-contract-situation.html",
+      "playerIds": [
+        "3112335",
+        "4683692"
+      ],
+      "teamIds": [
+        "7"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-047fbd2024a280ef",
+      "clusterId": "mv-contract-4683692-20261006",
+      "summary": "Nuggets GM Calls Nikola Jokic's Contract 'The Elephant In The Room'",
+      "claimType": "contract_movement",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "aggregation",
+      "publishedAt": "2026-12-02T18:29:48.000Z",
+      "sourceId": "outlet:realgm",
+      "sourceLabel": "RealGM",
+      "sourceUrl": "https://basketball.realgm.com/wiretap/288425/Nuggets-GM-Calls-Nikola-Jokics-Contract-The-Elephant-In-The-Room",
+      "playerIds": [
+        "3112335"
+      ],
+      "teamIds": [
+        "7"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-711b218e94840dbf",
+      "clusterId": "mv-trade-4432816-20261013",
+      "summary": "Warriors Linked to Coveted NBA Trade Target Amid Steph Curry Uncertainty",
+      "claimType": "trade_interest",
+      "evidenceClass": "rumored",
+      "state": "unresolved",
+      "provenanceKind": "aggregation",
+      "publishedAt": "2026-12-02T20:00:00.000Z",
+      "sourceId": "outlet:heavy",
+      "sourceLabel": "Heavy",
+      "sourceUrl": "https://heavy.com/sports/nba/golden-state-warriors/trey-murphy-warriors-trade-rumors/",
+      "playerIds": [
+        "3975"
+      ],
+      "teamIds": [
+        "9"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-dbd901176d5ad021",
+      "clusterId": "mv-trade-3907497-20261113",
+      "summary": "Report: Pelicans have ‘renewed talks’ with 1 team on Dejounte Murray trade",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "cites_report",
+      "publishedAt": "2026-12-02T23:49:26.000Z",
+      "sourceId": "reporter:sam-amick",
+      "sourceLabel": "Larry Brown Sports, citing Sam Amick (The Athletic)",
+      "reporterLabel": "Sam Amick",
+      "sourceUrl": "https://larrybrownsports.com/basketball/report-pelicans-renewed-talks-suns-dejounte-murray-trade/780913",
+      "playerIds": [
+        "3907497"
+      ],
+      "teamIds": [
+        "3"
+      ],
+      "isOriginal": false,
+      "negotiationSpecificity": "active_talks"
+    },
+    {
+      "id": "mv-623addad2090bc32",
+      "clusterId": "mv-trade-3907497-20261113",
+      "summary": "Suns, Pelicans Renew Jalen Green-Dejounte Murray Trade Talks",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "cites_report",
+      "publishedAt": "2026-12-03T00:47:54.000Z",
+      "sourceId": "reporter:sam-amick",
+      "sourceLabel": "Hoops Rumors, citing Sam Amick (The Athletic)",
+      "reporterLabel": "Sam Amick",
+      "sourceUrl": "https://www.hoopsrumors.com/2026/12/suns-pelicans-renew-jalen-green-dejounte-murray-trade-talks.html",
+      "playerIds": [
+        "3907497",
+        "4437244"
+      ],
+      "teamIds": [
+        "3",
+        "21"
+      ],
+      "isOriginal": false,
+      "negotiationSpecificity": "active_talks"
+    },
+    {
+      "id": "mv-37530d47a4443063",
+      "clusterId": "mv-trade-3907497-20261113",
+      "summary": "Suns, Pelicans Revisit Jalen Green, Dejounte Murray Trade Talks",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "cites_report",
+      "publishedAt": "2026-12-03T00:54:13.000Z",
+      "sourceId": "reporter:sam-amick",
+      "sourceLabel": "RealGM, citing Sam Amick (The Athletic)",
+      "reporterLabel": "Sam Amick",
+      "sourceUrl": "https://basketball.realgm.com/wiretap/288430/Suns-Pelicans-Revisit-Jalen-Green-Dejounte-Murray-Trade-Talks",
+      "playerIds": [
+        "3907497",
+        "4437244"
+      ],
+      "teamIds": [
+        "3",
+        "21"
+      ],
+      "isOriginal": false,
+      "negotiationSpecificity": "active_talks"
+    },
+    {
+      "id": "mv-53965c680eaf5bc4",
+      "clusterId": "mv-trade-3907497-20261113",
+      "summary": "Suns showing renewed trade interest in Pelicans’ Dejounte Murray",
+      "claimType": "trade_interest",
+      "evidenceClass": "rumored",
+      "state": "unresolved",
+      "provenanceKind": "aggregation",
+      "publishedAt": "2026-12-03T01:33:07.000Z",
+      "sourceId": "outlet:clutchpoints",
+      "sourceLabel": "ClutchPoints",
+      "sourceUrl": "https://clutchpoints.com/nba/phoenix-suns/suns-news-phoenix-trade-interest-pelicans-dejounte-murray",
+      "playerIds": [
+        "3907497"
+      ],
+      "teamIds": [
+        "3",
+        "21"
+      ],
+      "isOriginal": false,
+      "negotiationSpecificity": "contact"
+    },
+    {
+      "id": "mv-774855a5e73ce308",
+      "clusterId": "mv-trade-3907497-20261113",
+      "summary": "What’s next for Jalen Green amid Suns’ trade talks for Dejounte Murray",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "cites_report",
+      "publishedAt": "2026-12-03T01:41:45.000Z",
+      "sourceId": "reporter:sam-amick",
+      "sourceLabel": "ClutchPoints, citing Sam Amick (The Athletic)",
+      "reporterLabel": "Sam Amick",
+      "sourceUrl": "https://clutchpoints.com/nba/phoenix-suns/whats-next-for-jalen-green-suns-trade-talks-dejounte-murray",
+      "playerIds": [
+        "3907497",
+        "4437244"
+      ],
+      "teamIds": [
+        "21"
+      ],
+      "isOriginal": false,
+      "negotiationSpecificity": "active_talks"
+    },
+    {
+      "id": "mv-1d507625fffa02ba",
+      "clusterId": "mv-trade-3907497-20261113",
+      "summary": "NBA rumors: Pelicans, Suns making progress on potential Dejounte Murray for Jalen Green trade",
+      "claimType": "trade_interest",
+      "evidenceClass": "rumored",
+      "state": "unresolved",
+      "provenanceKind": "aggregation",
+      "publishedAt": "2026-12-03T02:17:58.000Z",
+      "sourceId": "outlet:cbs-sports",
+      "sourceLabel": "CBS Sports",
+      "sourceUrl": "https://www.cbssports.com/nba/news/nba-rumors-pelicans-suns-dejounte-murray-jalen-green-trade/",
+      "playerIds": [
+        "3907497",
+        "4437244"
+      ],
+      "teamIds": [
+        "3",
+        "21"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-0ade9d1b9c3c52d1",
+      "clusterId": "mv-contract-4683692-20261006",
+      "summary": "“Playing Like More Than a $50 Million Guy”: Karl-Anthony Towns’ Contract Demand Could Force Knicks to Make Tough Roster Decisions",
+      "claimType": "contract_movement",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "cites_report",
+      "publishedAt": "2026-12-03T04:30:18.000Z",
+      "sourceId": "reporter:michael-scotto",
+      "sourceLabel": "Basketball News, citing Michael Scotto (HoopsHype)",
+      "reporterLabel": "Michael Scotto",
+      "sourceUrl": "https://www.basketballnews.com/news/basketballnews-nba-active-news-playing-like-more-than-a-fifty-million-guy-karl-anthony-towns-contract-demand-could-force-new-york-knicks-to-make-tough-roster-decisions/",
+      "playerIds": [
+        "3136195"
+      ],
+      "teamIds": [
+        "18"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-b25bc484d6a737b9",
+      "clusterId": "mv-trade-3907497-20261113",
+      "summary": "Suns reportedly trade Jalen Green to Pelicans for Dejounte Murray, second-round pick",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "cites_report",
+      "publishedAt": "2026-12-03T05:03:42.000Z",
+      "sourceId": "outlet:yahoo-sports",
+      "sourceLabel": "Yahoo Sports",
+      "sourceUrl": "https://sports.yahoo.com/nba/breaking-news/article/suns-reportedly-trade-jalen-green-to-pelicans-for-dejounte-murray-second-round-pick-050342073.html",
+      "playerIds": [
+        "3907497",
+        "4437244"
+      ],
+      "teamIds": [
+        "3",
+        "21"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-8004e0772e1a82b4",
+      "clusterId": "mv-trade-3907497-20261113",
+      "summary": "Suns Trading Jalen Green To Pelicans For Dejounte Murray, Draft Picks",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "cites_report",
+      "publishedAt": "2026-12-03T05:07:39.000Z",
+      "sourceId": "reporter:shams-charania-phoenix",
+      "sourceLabel": "Hoops Rumors, citing Shams Charania. Phoenix (ESPN)",
+      "reporterLabel": "Shams Charania. Phoenix, Shams Charania, Jake Fischer",
+      "sourceUrl": "https://www.hoopsrumors.com/2026/12/suns-trading-jalen-green-to-pelicans-for-dejounte-murray-draft-picks.html",
+      "playerIds": [
+        "3907497",
+        "4437244"
+      ],
+      "teamIds": [
+        "3",
+        "21"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-b307020e714cbc85",
+      "clusterId": "mv-trade-3907497-20261113",
+      "summary": "Pelicans Trade Dejounte Murray To Suns For Jalen Green",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "cites_report",
+      "publishedAt": "2026-12-03T05:10:21.000Z",
+      "sourceId": "reporter:shams-charania",
+      "sourceLabel": "RealGM, citing Shams Charania (ESPN)",
+      "reporterLabel": "Shams Charania",
+      "sourceUrl": "https://basketball.realgm.com/wiretap/288431/Pelicans-Trade-Dejounte-Murray-To-Suns-For-Jalen-Green",
+      "playerIds": [
+        "3907497",
+        "4437244"
+      ],
+      "teamIds": [
+        "3",
+        "21"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-52cec1c6c2384d6c",
+      "clusterId": "mv-trade-3907497-20261113",
+      "summary": "Pelicans trade Dejounte Murray to Suns for Jalen Green: Sources",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "cites_report",
+      "publishedAt": "2026-12-03T05:10:23.000Z",
+      "sourceId": "outlet:the-athletic",
+      "sourceLabel": "The Athletic",
+      "sourceUrl": "https://www.nytimes.com/athletic/7790315/2026/12/03/dejounte-murray-trade-jalen-green-nba/",
+      "playerIds": [
+        "3907497",
+        "4437244"
+      ],
+      "teamIds": [
+        "3",
+        "21"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-7abab4b8e5c8d33d",
+      "clusterId": "mv-trade-3907497-20261113",
+      "summary": "Suns and Pelicans Jalen Green for Dejounte Murray Trade Benefits Neither Team",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "cites_report",
+      "publishedAt": "2026-12-03T05:12:57.000Z",
+      "sourceId": "reporter:shams-charania",
+      "sourceLabel": "Heavy, citing Shams Charania (ESPN)",
+      "reporterLabel": "Shams Charania",
+      "sourceUrl": "https://heavy.com/sports/nba/suns-pelicans-reportedly-getting-close-trade-benefits-neither/",
+      "playerIds": [
+        "3907497",
+        "4437244"
+      ],
+      "teamIds": [
+        "3",
+        "21"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-7cd76aa28affcba8",
+      "clusterId": "mv-trade-3907497-20261113",
+      "summary": "Suns trade Jalen Green to a Western Conference team",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "cites_report",
+      "publishedAt": "2026-12-03T05:18:11.000Z",
+      "sourceId": "reporter:shams-charania",
+      "sourceLabel": "Larry Brown Sports, citing Shams Charania (ESPN)",
+      "reporterLabel": "Shams Charania",
+      "sourceUrl": "https://larrybrownsports.com/basketball/suns-trade-jalen-green-west-pelicans/780951",
+      "playerIds": [
+        "4437244"
+      ],
+      "teamIds": [
+        "21"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-8f134fa4155c6d28",
+      "clusterId": "mv-trade-3907497-20261113",
+      "summary": "Report: New Orleans trading Dejounte Murray to Phoenix for Jalen Green, second-round picks",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "cites_report",
+      "publishedAt": "2026-12-03T05:50:13.000Z",
+      "sourceId": "outlet:yahoo-sports",
+      "sourceLabel": "Yahoo Sports",
+      "sourceUrl": "https://sports.yahoo.com/nba/articles/report-orleans-trading-dejounte-murray-055013121.html",
+      "playerIds": [
+        "3907497",
+        "4437244"
+      ],
+      "teamIds": [],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-9cb215b813264bd0",
+      "clusterId": "mv-trade-3907497-20261113",
+      "summary": "Suns' Four-Game Losing Streak Reignited Trade Talks For Dejounte Murray",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "cites_report",
+      "publishedAt": "2026-12-03T07:40:53.000Z",
+      "sourceId": "reporter:marc-stein",
+      "sourceLabel": "RealGM, citing Marc Stein (The Stein Line)",
+      "reporterLabel": "Marc Stein, Jake Fischer",
+      "sourceUrl": "https://basketball.realgm.com/wiretap/288435/Suns-Four-Game-Losing-Streak-Reignited-Trade-Talks-For-Dejounte-Murray",
+      "playerIds": [
+        "3907497"
+      ],
+      "teamIds": [
+        "21"
+      ],
+      "isOriginal": false,
+      "negotiationSpecificity": "active_talks"
+    },
+    {
+      "id": "mv-5170ec02a5e2bc13",
+      "clusterId": "mv-trade-6442-20261001",
+      "summary": "Suns not expected to pursue Anthony Davis",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "cites_report",
+      "publishedAt": "2026-12-03T10:24:49.000Z",
+      "sourceId": "outlet:talkbasket",
+      "sourceLabel": "TalkBasket",
+      "sourceUrl": "https://www.talkbasket.net/231759-suns-not-expected-to-pursue-anthony-davis",
+      "playerIds": [
+        "6583"
+      ],
+      "teamIds": [
+        "21"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-d5a8e2cd51240b53",
+      "clusterId": "mv-trade-3907497-20261113",
+      "summary": "“It Just Wasn’t Working”: Devin Booker Breaks Silence on Suns Trading Jalen Green, Sends Message to Former Teammate",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "official_statement",
+      "publishedAt": "2026-12-03T11:50:00.000Z",
+      "sourceId": "outlet:essentiallysports",
+      "sourceLabel": "EssentiallySports",
+      "sourceUrl": "https://www.essentiallysports.com/nba-active-basketball-news-it-just-wasnt-working-devin-booker-breaks-silence-on-suns-trading-jalen-green-sends-message-to-former-teammate/",
+      "playerIds": [
+        "3136193",
+        "4437244"
+      ],
+      "teamIds": [
+        "21"
+      ],
+      "isOriginal": true
+    },
+    {
       "id": "mv-nba-tx-4e7ca40ab1c09a09",
       "clusterId": "mv-contract-3907387-20260904",
       "summary": "Signed guard Ben Simmons to a Contract.",
@@ -16799,7 +17324,7 @@
     {
       "id": "mv-nba-tx-5c64a960de248a10",
       "clusterId": "mv-trade-4702384-20261108",
-      "summary": "Acquired guard Nique Clifford from Sacramento Kings.",
+      "summary": "Acquired guard Nique Clifford from Sacramento Kings in exchange for draft consideration.",
       "claimType": "trade_interest",
       "evidenceClass": "reported",
       "state": "completed",
@@ -17868,7 +18393,7 @@
         "4433247"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-02T12:48:28.835Z"
+      "resolvedAt": "2026-12-03T12:58:26.556Z"
     },
     {
       "clusterId": "mv-trade-2990984-20260922",
@@ -17906,7 +18431,7 @@
         "3136195"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-02T12:48:28.835Z"
+      "resolvedAt": "2026-12-03T12:58:26.556Z"
     },
     {
       "clusterId": "mv-contract-4433629-20260930",
@@ -17924,7 +18449,7 @@
         "4395625"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-02T12:48:28.835Z"
+      "resolvedAt": "2026-12-03T12:58:26.556Z"
     },
     {
       "clusterId": "mv-contract-4432241-20261001",
@@ -17942,7 +18467,7 @@
         "3102531"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-02T12:48:28.835Z"
+      "resolvedAt": "2026-12-03T12:58:26.556Z"
     },
     {
       "clusterId": "mv-contract-4701208-20261002",
@@ -17950,7 +18475,7 @@
         "4701208"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-02T12:48:28.835Z"
+      "resolvedAt": "2026-12-03T12:58:26.556Z"
     },
     {
       "clusterId": "mv-contract-4709138-20261002",
@@ -17969,7 +18494,8 @@
         "4683692",
         "3136195",
         "3062679",
-        "4431823"
+        "4431823",
+        "3112335"
       ],
       "outcome": "materialized",
       "resolvedAt": "2026-10-19T12:00:00.000Z",
