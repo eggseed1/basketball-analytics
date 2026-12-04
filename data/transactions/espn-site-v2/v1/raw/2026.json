@@ -2,9 +2,42 @@
   "source": "espn-site-v2-transactions",
   "datasetVersion": "1.0",
   "espnCalendarYear": 2026,
-  "fetchedAt": "2026-12-03T12:57:25.218Z",
-  "apiCount": 450,
+  "fetchedAt": "2026-12-04T11:36:56.275Z",
+  "apiCount": 453,
   "rows": [
+    {
+      "date": "2026-12-03T08:00Z",
+      "description": "Fired head coach Doug Christie.",
+      "team": {
+        "id": "23",
+        "abbreviation": "SAC",
+        "displayName": "Sacramento Kings",
+        "location": "Sacramento",
+        "name": "Kings"
+      }
+    },
+    {
+      "date": "2026-12-03T08:00Z",
+      "description": "Acquired G Dejounte Murray, a future second-round pick and a second-round pick swap from New Orleans in exchange for G Jalen Green.",
+      "team": {
+        "id": "21",
+        "abbreviation": "PHX",
+        "displayName": "Phoenix Suns",
+        "location": "Phoenix",
+        "name": "Suns"
+      }
+    },
+    {
+      "date": "2026-12-03T08:00Z",
+      "description": "Acquired G Jalen Green from Phoenix Suns for G Dejounte Murray, a future second-round pick and a second-round pick swap.",
+      "team": {
+        "id": "3",
+        "abbreviation": "NO",
+        "displayName": "New Orleans Pelicans",
+        "location": "New Orleans",
+        "name": "Pelicans"
+      }
+    },
     {
       "date": "2026-12-02T08:00Z",
       "description": "Signed G Cam Thomas to a rest-of-season contract. Waived C Tony Bradley.",

@@ -1,8 +1,8 @@
 {
   "meta": {
     "methodologyVersion": "p18c2-1.0",
-    "snapshotDate": "2026-12-03",
-    "retrievedAt": "2026-12-03T13:09:09.903Z",
+    "snapshotDate": "2026-12-04",
+    "retrievedAt": "2026-12-04T11:46:36.156Z",
     "sourceSet": [
       "espn-site-roster-live",
       "data/salaries/player-salaries-2000-2025.csv",

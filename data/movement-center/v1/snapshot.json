@@ -3,13 +3,13 @@
     "methodologyVersion": "movement-m1-0.2+movement-rules-v2",
     "status": "NEWS_INGEST_M1",
     "season": "2026-27",
-    "snapshotDate": "2026-12-03",
+    "snapshotDate": "2026-12-04",
     "disclaimer": "Stories are sorted by rules, so some may be missed or mislabeled. Evidence scores rate the reporting, not the odds of a move.",
-    "builtAt": "2026-12-03T12:58:26.556Z",
+    "builtAt": "2026-12-04T11:38:10.613Z",
     "rosterPlayerCount": 513,
-    "headlinesScanned": 21052,
-    "latestHeadlineAt": "2026-12-03T12:34:20.000Z",
-    "latestTransactionDate": "2026-12-02",
+    "headlinesScanned": 21393,
+    "latestHeadlineAt": "2026-12-04T11:30:00.000Z",
+    "latestTransactionDate": "2026-12-03",
     "tradeWindowStart": "2026-06-01",
     "feeds": [
       "Basketball News",
@@ -775,12 +775,17 @@
         "mv-2ba49791cdf48055",
         "mv-b64347340f21d3d9",
         "mv-60443b42b185d8ca",
-        "mv-5170ec02a5e2bc13"
+        "mv-5170ec02a5e2bc13",
+        "mv-37c82fbabd0e05b9",
+        "mv-768efdde7b037c96",
+        "mv-ef0018dfc3261423",
+        "mv-8b9e35d067735cf3",
+        "mv-d6c5bab8f403b81a"
       ],
       "evidenceClass": "reported",
       "state": "unresolved",
       "firstSeenAt": "2026-10-01T01:04:56.000Z",
-      "lastMeaningfulAt": "2026-12-03T10:24:49.000Z",
+      "lastMeaningfulAt": "2026-12-04T04:49:29.000Z",
       "linkedPlayerIds": [
         "6442",
         "6583",
@@ -1952,12 +1957,14 @@
         "mv-83e13f9732e1e2cb",
         "mv-7feccabafebb591c",
         "mv-11b6456e6f204280",
-        "mv-5bb890f550e9944a"
+        "mv-5bb890f550e9944a",
+        "mv-espn-tx-7d353f4b645bcff3",
+        "mv-espn-tx-c58fdf2e1fc1c354"
       ],
       "evidenceClass": "reported",
-      "state": "unresolved",
+      "state": "fell_through",
       "firstSeenAt": "2026-10-28T15:58:25.000Z",
-      "lastMeaningfulAt": "2026-11-13T20:26:40.000Z",
+      "lastMeaningfulAt": "2026-12-03T12:00:00.000Z",
       "linkedPlayerIds": [
         "3112335",
         "3936299",
@@ -1976,7 +1983,45 @@
         "21",
         "14",
         "3"
-      ]
+      ],
+      "deal": {
+        "date": "2026-12-03",
+        "sides": [
+          {
+            "teamId": "3",
+            "teamName": "Pelicans",
+            "receives": [
+              {
+                "label": "Jalen Green",
+                "playerId": "4437244",
+                "fromTeamId": "21"
+              }
+            ]
+          },
+          {
+            "teamId": "21",
+            "teamName": "Suns",
+            "receives": [
+              {
+                "label": "Dejounte Murray",
+                "playerId": "3907497",
+                "fromTeamId": "3"
+              },
+              {
+                "label": "a future second-round pick",
+                "nonPlayer": true,
+                "fromTeamId": "3"
+              },
+              {
+                "label": "a second-round pick swap",
+                "nonPlayer": true,
+                "fromTeamId": "3"
+              }
+            ]
+          }
+        ]
+      },
+      "resolutionNote": "Traded to the Pelicans. Reports had named the Nuggets, the Warriors, the Bulls, the Grizzlies, the Kings or the Heat."
     },
     {
       "id": "mv-contract-5211983-20261029",
@@ -2001,19 +2046,58 @@
       "headline": "Jalen Green: trade talk",
       "primaryClaimId": "mv-3a757d2090bcce2b",
       "claimIds": [
-        "mv-3a757d2090bcce2b"
+        "mv-3a757d2090bcce2b",
+        "mv-espn-tx-7d353f4b645bcff3~mv-trade-4437244-20261029",
+        "mv-espn-tx-c58fdf2e1fc1c354~mv-trade-4437244-20261029"
       ],
       "evidenceClass": "reported",
-      "state": "unresolved",
+      "state": "completed",
       "firstSeenAt": "2026-10-29T22:26:47.000Z",
-      "lastMeaningfulAt": "2026-10-29T22:26:47.000Z",
+      "lastMeaningfulAt": "2026-12-03T12:00:00.000Z",
       "linkedPlayerIds": [
         "4437244"
       ],
       "linkedTeamIds": [
         "21",
         "3"
-      ]
+      ],
+      "deal": {
+        "date": "2026-12-03",
+        "sides": [
+          {
+            "teamId": "3",
+            "teamName": "Pelicans",
+            "receives": [
+              {
+                "label": "Jalen Green",
+                "playerId": "4437244",
+                "fromTeamId": "21"
+              }
+            ]
+          },
+          {
+            "teamId": "21",
+            "teamName": "Suns",
+            "receives": [
+              {
+                "label": "Dejounte Murray",
+                "playerId": "3907497",
+                "fromTeamId": "3"
+              },
+              {
+                "label": "a future second-round pick",
+                "nonPlayer": true,
+                "fromTeamId": "3"
+              },
+              {
+                "label": "a second-round pick swap",
+                "nonPlayer": true,
+                "fromTeamId": "3"
+              }
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "mv-trade-3907387-20261030",
@@ -2504,12 +2588,16 @@
         "mv-7cd76aa28affcba8",
         "mv-8f134fa4155c6d28",
         "mv-9cb215b813264bd0",
-        "mv-d5a8e2cd51240b53"
+        "mv-d5a8e2cd51240b53",
+        "mv-2be32cc54a179033",
+        "mv-031fa692f00d73e7",
+        "mv-espn-tx-7d353f4b645bcff3~mv-trade-3907497-20261113",
+        "mv-espn-tx-c58fdf2e1fc1c354~mv-trade-3907497-20261113"
       ],
       "evidenceClass": "reported",
-      "state": "unresolved",
+      "state": "fell_through",
       "firstSeenAt": "2026-11-13T19:54:42.000Z",
-      "lastMeaningfulAt": "2026-12-03T11:50:00.000Z",
+      "lastMeaningfulAt": "2026-12-03T12:00:00.000Z",
       "linkedPlayerIds": [
         "3907497",
         "4437244",
@@ -2526,7 +2614,45 @@
         "13",
         "26",
         "6"
-      ]
+      ],
+      "deal": {
+        "date": "2026-12-03",
+        "sides": [
+          {
+            "teamId": "3",
+            "teamName": "Pelicans",
+            "receives": [
+              {
+                "label": "Jalen Green",
+                "playerId": "4437244",
+                "fromTeamId": "21"
+              }
+            ]
+          },
+          {
+            "teamId": "21",
+            "teamName": "Suns",
+            "receives": [
+              {
+                "label": "Dejounte Murray",
+                "playerId": "3907497",
+                "fromTeamId": "3"
+              },
+              {
+                "label": "a future second-round pick",
+                "nonPlayer": true,
+                "fromTeamId": "3"
+              },
+              {
+                "label": "a second-round pick swap",
+                "nonPlayer": true,
+                "fromTeamId": "3"
+              }
+            ]
+          }
+        ]
+      },
+      "resolutionNote": "Traded to the Pelicans. Reports had named the Heat, the Warriors, the Lakers or the Jazz."
     },
     {
       "id": "mv-trade-4251-20261114",
@@ -2588,21 +2714,26 @@
     },
     {
       "id": "mv-trade-3064440-20261117",
-      "headline": "Zach LaVine: trade talk",
+      "headline": "Zach LaVine, Domantas Sabonis and others: trade talk",
       "primaryClaimId": "mv-86b8ddf0866d1122",
       "claimIds": [
         "mv-faf73139bad11fa7",
         "mv-e589bb85ef45e8cf",
         "mv-6286ccea1a70c06f",
         "mv-d3062ca4097cc0fa",
-        "mv-86b8ddf0866d1122"
+        "mv-86b8ddf0866d1122",
+        "mv-2323f9851bf83e87",
+        "mv-ac4fc491fd6aa90f",
+        "mv-508e0a30fe6ef124"
       ],
       "evidenceClass": "reported",
       "state": "unresolved",
       "firstSeenAt": "2026-11-17T19:18:04.000Z",
-      "lastMeaningfulAt": "2026-11-30T16:41:51.000Z",
+      "lastMeaningfulAt": "2026-12-04T09:47:37.000Z",
       "linkedPlayerIds": [
-        "3064440"
+        "3064440",
+        "3155942",
+        "5142620"
       ],
       "linkedTeamIds": [
         "14",
@@ -16933,6 +17064,217 @@
       "isOriginal": true
     },
     {
+      "id": "mv-37c82fbabd0e05b9",
+      "clusterId": "mv-trade-6442-20261001",
+      "summary": "Suns Not Expected To Have Interest In Anthony Davis",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "aggregation",
+      "publishedAt": "2026-12-03T13:37:03.000Z",
+      "sourceId": "outlet:realgm",
+      "sourceLabel": "RealGM",
+      "sourceUrl": "https://basketball.realgm.com/wiretap/288468/Suns-Not-Expected-To-Have-Interest-In-Anthony-Davis",
+      "playerIds": [
+        "6583"
+      ],
+      "teamIds": [
+        "21"
+      ],
+      "isOriginal": false,
+      "negotiationSpecificity": "contact"
+    },
+    {
+      "id": "mv-768efdde7b037c96",
+      "clusterId": "mv-trade-6442-20261001",
+      "summary": "Warriors Learn Anthony Davis Asking Price as Trade Rumors Heat Up",
+      "claimType": "trade_interest",
+      "evidenceClass": "rumored",
+      "state": "unresolved",
+      "provenanceKind": "aggregation",
+      "publishedAt": "2026-12-03T16:10:16.000Z",
+      "sourceId": "outlet:heavy",
+      "sourceLabel": "Heavy",
+      "sourceUrl": "https://heavy.com/sports/nba/golden-state-warriors/warriors-anthony-davis-trade-price/",
+      "playerIds": [
+        "6583"
+      ],
+      "teamIds": [
+        "9",
+        "14"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-2323f9851bf83e87",
+      "clusterId": "mv-trade-3064440-20261117",
+      "summary": "Kings make Sabonis, LaVine and Monk available in trade talks",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "cites_report",
+      "publishedAt": "2026-12-03T18:26:49.000Z",
+      "sourceId": "reporter:anthony-slater",
+      "sourceLabel": "TalkBasket, citing Anthony Slater (ESPN)",
+      "reporterLabel": "Anthony Slater",
+      "sourceUrl": "https://www.talkbasket.net/231822-kings-make-sabonis-lavine-and-monk-available-in-trade-talks",
+      "playerIds": [
+        "3064440",
+        "3155942"
+      ],
+      "teamIds": [
+        "23"
+      ],
+      "isOriginal": false,
+      "negotiationSpecificity": "active_talks"
+    },
+    {
+      "id": "mv-ac4fc491fd6aa90f",
+      "clusterId": "mv-trade-3064440-20261117",
+      "summary": "Kings To Shop LaVine, Sabonis, Monk As Rebuild Centers On Darius Acuff Jr.",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "aggregation",
+      "publishedAt": "2026-12-03T21:14:17.000Z",
+      "sourceId": "outlet:realgm",
+      "sourceLabel": "RealGM",
+      "sourceUrl": "https://basketball.realgm.com/wiretap/288487/Kings-To-Shop-LaVine-Sabonis-Monk-As-Rebuild-Centers-On-Darius-Acuff-Jr",
+      "playerIds": [
+        "5142620",
+        "3064440",
+        "3155942"
+      ],
+      "teamIds": [
+        "23"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-2be32cc54a179033",
+      "clusterId": "mv-trade-3907497-20261113",
+      "summary": "Warriors Renew Trey Murphy Trade Interest With Strict Limitation",
+      "claimType": "trade_interest",
+      "evidenceClass": "rumored",
+      "state": "unresolved",
+      "provenanceKind": "aggregation",
+      "publishedAt": "2026-12-04T02:06:58.000Z",
+      "sourceId": "outlet:heavy",
+      "sourceLabel": "Heavy",
+      "sourceUrl": "https://heavy.com/sports/nba/golden-state-warriors/warriors-renew-trey-murphy-trade-interest/",
+      "playerIds": [
+        "4397688"
+      ],
+      "teamIds": [
+        "9"
+      ],
+      "isOriginal": false,
+      "negotiationSpecificity": "contact"
+    },
+    {
+      "id": "mv-ef0018dfc3261423",
+      "clusterId": "mv-trade-6442-20261001",
+      "summary": "NBA Insider Shuts Down Warriors’ Anthony Davis Trade Interest",
+      "claimType": "trade_interest",
+      "evidenceClass": "rumored",
+      "state": "unresolved",
+      "provenanceKind": "aggregation",
+      "publishedAt": "2026-12-04T02:41:07.000Z",
+      "sourceId": "outlet:heavy",
+      "sourceLabel": "Heavy",
+      "sourceUrl": "https://heavy.com/sports/nba/golden-state-warriors/nba-insider-warriors-anthony-davis-trade/",
+      "playerIds": [
+        "6583"
+      ],
+      "teamIds": [
+        "9"
+      ],
+      "isOriginal": false,
+      "negotiationSpecificity": "contact"
+    },
+    {
+      "id": "mv-8b9e35d067735cf3",
+      "clusterId": "mv-trade-6442-20261001",
+      "summary": "Nikola Jokic Trade Talk Takes a Stunning Turn as Stephen A. Smith Tells Nuggets to Cash In Before It’s Too Late",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "official_statement",
+      "publishedAt": "2026-12-04T03:30:41.000Z",
+      "sourceId": "outlet:basketball-news",
+      "sourceLabel": "Basketball News",
+      "sourceUrl": "https://www.basketballnews.com/news/basketballnews-nba-active-news-nikola-jokic-trade-talk-takes-a-stunning-turn-as-stephen-a-smith-tells-denver-nuggets-to-cash-in-before-its-too-late/",
+      "playerIds": [
+        "3112335"
+      ],
+      "teamIds": [
+        "7"
+      ],
+      "isOriginal": true
+    },
+    {
+      "id": "mv-031fa692f00d73e7",
+      "clusterId": "mv-trade-3907497-20261113",
+      "summary": "Warriors Get Bad News on Coveted Trey Murphy III Trade Target After ESPN Insider’s Report",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "cites_report",
+      "publishedAt": "2026-12-04T03:35:57.000Z",
+      "sourceId": "reporter:brian-windhorst",
+      "sourceLabel": "Heavy, citing Brian Windhorst (ESPN)",
+      "reporterLabel": "Brian Windhorst",
+      "sourceUrl": "https://heavy.com/sports/nba/golden-state-warriors/warriors-trey-murphy-trade-windhorst-update/",
+      "playerIds": [
+        "4397688"
+      ],
+      "teamIds": [
+        "9"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-d6c5bab8f403b81a",
+      "clusterId": "mv-trade-6442-20261001",
+      "summary": "Warriors’ Anthony Davis Trade Rumors Get Reality Check as NBA Insider Questions Giving Up Two First-Round Picks",
+      "claimType": "trade_interest",
+      "evidenceClass": "rumored",
+      "state": "unresolved",
+      "provenanceKind": "aggregation",
+      "publishedAt": "2026-12-04T04:49:29.000Z",
+      "sourceId": "outlet:basketball-news",
+      "sourceLabel": "Basketball News",
+      "sourceUrl": "https://www.basketballnews.com/news/basketballnews-nba-active-news-warriors-anthony-davis-trade-rumors-get-reality-check-as-nba-insider-questions-giving-up-two-first-round-picks/",
+      "playerIds": [
+        "6583"
+      ],
+      "teamIds": [
+        "9"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-508e0a30fe6ef124",
+      "clusterId": "mv-trade-3064440-20261117",
+      "summary": "Kings GM addresses trade rumors involving Sabonis, LaVine",
+      "claimType": "trade_interest",
+      "evidenceClass": "rumored",
+      "state": "unresolved",
+      "provenanceKind": "aggregation",
+      "publishedAt": "2026-12-04T09:47:37.000Z",
+      "sourceId": "outlet:talkbasket",
+      "sourceLabel": "TalkBasket",
+      "sourceUrl": "https://www.talkbasket.net/231947-kings-gm-addresses-trade-rumors-involving-sabonis-lavine",
+      "playerIds": [
+        "3064440",
+        "3155942"
+      ],
+      "teamIds": [
+        "23"
+      ],
+      "isOriginal": false
+    },
+    {
       "id": "mv-nba-tx-4e7ca40ab1c09a09",
       "clusterId": "mv-contract-3907387-20260904",
       "summary": "Signed guard Ben Simmons to a Contract.",
@@ -17302,6 +17644,90 @@
       "isOriginal": true
     },
     {
+      "id": "mv-espn-tx-7d353f4b645bcff3",
+      "clusterId": "mv-trade-3112335-20261028",
+      "summary": "Acquired G Jalen Green from Phoenix Suns for G Dejounte Murray, a future second-round pick and a second-round pick swap.",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "completed",
+      "provenanceKind": "completed_transaction",
+      "publishedAt": "2026-12-03T12:00:00.000Z",
+      "sourceId": "ledger:espn-transactions",
+      "sourceLabel": "Transaction log",
+      "sourceUrl": "/offseason",
+      "playerIds": [
+        "3907497",
+        "4437244"
+      ],
+      "teamIds": [
+        "3"
+      ],
+      "isOriginal": true
+    },
+    {
+      "id": "mv-espn-tx-c58fdf2e1fc1c354",
+      "clusterId": "mv-trade-3112335-20261028",
+      "summary": "Acquired G Dejounte Murray, a future second-round pick and a second-round pick swap from New Orleans in exchange for G Jalen Green.",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "completed",
+      "provenanceKind": "completed_transaction",
+      "publishedAt": "2026-12-03T12:00:00.000Z",
+      "sourceId": "ledger:espn-transactions",
+      "sourceLabel": "Transaction log",
+      "sourceUrl": "/offseason",
+      "playerIds": [
+        "3907497",
+        "4437244"
+      ],
+      "teamIds": [
+        "21"
+      ],
+      "isOriginal": true
+    },
+    {
+      "id": "mv-espn-tx-7d353f4b645bcff3~mv-trade-4437244-20261029",
+      "clusterId": "mv-trade-4437244-20261029",
+      "summary": "Acquired G Jalen Green from Phoenix Suns for G Dejounte Murray, a future second-round pick and a second-round pick swap.",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "completed",
+      "provenanceKind": "completed_transaction",
+      "publishedAt": "2026-12-03T12:00:00.000Z",
+      "sourceId": "ledger:espn-transactions",
+      "sourceLabel": "Transaction log",
+      "sourceUrl": "/offseason",
+      "playerIds": [
+        "3907497",
+        "4437244"
+      ],
+      "teamIds": [
+        "3"
+      ],
+      "isOriginal": true
+    },
+    {
+      "id": "mv-espn-tx-c58fdf2e1fc1c354~mv-trade-4437244-20261029",
+      "clusterId": "mv-trade-4437244-20261029",
+      "summary": "Acquired G Dejounte Murray, a future second-round pick and a second-round pick swap from New Orleans in exchange for G Jalen Green.",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "completed",
+      "provenanceKind": "completed_transaction",
+      "publishedAt": "2026-12-03T12:00:00.000Z",
+      "sourceId": "ledger:espn-transactions",
+      "sourceLabel": "Transaction log",
+      "sourceUrl": "/offseason",
+      "playerIds": [
+        "3907497",
+        "4437244"
+      ],
+      "teamIds": [
+        "21"
+      ],
+      "isOriginal": true
+    },
+    {
       "id": "mv-espn-tx-a5a81ef7213dce23",
       "clusterId": "mv-trade-4702384-20261108",
       "summary": "Traded G Nique Clifford to the Oklahoma City Thunder.",
@@ -17398,6 +17824,48 @@
       ],
       "teamIds": [
         "23"
+      ],
+      "isOriginal": true
+    },
+    {
+      "id": "mv-espn-tx-7d353f4b645bcff3~mv-trade-3907497-20261113",
+      "clusterId": "mv-trade-3907497-20261113",
+      "summary": "Acquired G Jalen Green from Phoenix Suns for G Dejounte Murray, a future second-round pick and a second-round pick swap.",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "completed",
+      "provenanceKind": "completed_transaction",
+      "publishedAt": "2026-12-03T12:00:00.000Z",
+      "sourceId": "ledger:espn-transactions",
+      "sourceLabel": "Transaction log",
+      "sourceUrl": "/offseason",
+      "playerIds": [
+        "3907497",
+        "4437244"
+      ],
+      "teamIds": [
+        "3"
+      ],
+      "isOriginal": true
+    },
+    {
+      "id": "mv-espn-tx-c58fdf2e1fc1c354~mv-trade-3907497-20261113",
+      "clusterId": "mv-trade-3907497-20261113",
+      "summary": "Acquired G Dejounte Murray, a future second-round pick and a second-round pick swap from New Orleans in exchange for G Jalen Green.",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "completed",
+      "provenanceKind": "completed_transaction",
+      "publishedAt": "2026-12-03T12:00:00.000Z",
+      "sourceId": "ledger:espn-transactions",
+      "sourceLabel": "Transaction log",
+      "sourceUrl": "/offseason",
+      "playerIds": [
+        "3907497",
+        "4437244"
+      ],
+      "teamIds": [
+        "21"
       ],
       "isOriginal": true
     },
@@ -18393,7 +18861,7 @@
         "4433247"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-03T12:58:26.556Z"
+      "resolvedAt": "2026-12-04T11:38:10.613Z"
     },
     {
       "clusterId": "mv-trade-2990984-20260922",
@@ -18431,7 +18899,7 @@
         "3136195"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-03T12:58:26.556Z"
+      "resolvedAt": "2026-12-04T11:38:10.613Z"
     },
     {
       "clusterId": "mv-contract-4433629-20260930",
@@ -18449,7 +18917,7 @@
         "4395625"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-03T12:58:26.556Z"
+      "resolvedAt": "2026-12-04T11:38:10.613Z"
     },
     {
       "clusterId": "mv-contract-4432241-20261001",
@@ -18467,7 +18935,7 @@
         "3102531"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-03T12:58:26.556Z"
+      "resolvedAt": "2026-12-04T11:38:10.613Z"
     },
     {
       "clusterId": "mv-contract-4701208-20261002",
@@ -18475,7 +18943,7 @@
         "4701208"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-03T12:58:26.556Z"
+      "resolvedAt": "2026-12-04T11:38:10.613Z"
     },
     {
       "clusterId": "mv-contract-4709138-20261002",
@@ -18565,6 +19033,33 @@
       "suppressTradeSpeculation": false
     },
     {
+      "clusterId": "mv-trade-3112335-20261028",
+      "playerIds": [
+        "3112335",
+        "3936299",
+        "3136193",
+        "4066261",
+        "6589",
+        "5142620",
+        "4437244"
+      ],
+      "outcome": "partially_materialized",
+      "resolvedAt": "2026-12-03T12:00:00.000Z",
+      "transactionRef": "espn-tx-c58fdf2e1fc1c354",
+      "note": "Traded to the Pelicans. Reports had named the Nuggets, the Warriors, the Bulls, the Grizzlies, the Kings or the Heat.",
+      "suppressTradeSpeculation": true
+    },
+    {
+      "clusterId": "mv-trade-4437244-20261029",
+      "playerIds": [
+        "4437244"
+      ],
+      "outcome": "materialized",
+      "resolvedAt": "2026-12-03T12:00:00.000Z",
+      "transactionRef": "espn-tx-c58fdf2e1fc1c354",
+      "suppressTradeSpeculation": true
+    },
+    {
       "clusterId": "mv-trade-4702384-20261108",
       "playerIds": [
         "4702384",
@@ -18604,6 +19099,22 @@
       "resolvedAt": "2026-11-23T12:00:00.000Z",
       "transactionRef": "espn-tx-93af351326c519ea",
       "suppressTradeSpeculation": false
+    },
+    {
+      "clusterId": "mv-trade-3907497-20261113",
+      "playerIds": [
+        "3907497",
+        "4437244",
+        "4395628",
+        "4397688",
+        "6442",
+        "3136193"
+      ],
+      "outcome": "partially_materialized",
+      "resolvedAt": "2026-12-03T12:00:00.000Z",
+      "transactionRef": "espn-tx-c58fdf2e1fc1c354",
+      "note": "Traded to the Pelicans. Reports had named the Heat, the Warriors, the Lakers or the Jazz.",
+      "suppressTradeSpeculation": true
     },
     {
       "clusterId": "mv-contract-2995706-20261116",
