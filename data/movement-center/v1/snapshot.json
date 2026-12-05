@@ -3,12 +3,12 @@
     "methodologyVersion": "movement-m1-0.2+movement-rules-v2",
     "status": "NEWS_INGEST_M1",
     "season": "2026-27",
-    "snapshotDate": "2026-12-04",
+    "snapshotDate": "2026-12-05",
     "disclaimer": "Stories are sorted by rules, so some may be missed or mislabeled. Evidence scores rate the reporting, not the odds of a move.",
-    "builtAt": "2026-12-04T11:38:10.613Z",
+    "builtAt": "2026-12-05T11:34:11.093Z",
     "rosterPlayerCount": 513,
-    "headlinesScanned": 21393,
-    "latestHeadlineAt": "2026-12-04T11:30:00.000Z",
+    "headlinesScanned": 21728,
+    "latestHeadlineAt": "2026-12-05T11:33:14.000Z",
     "latestTransactionDate": "2026-12-03",
     "tradeWindowStart": "2026-06-01",
     "feeds": [
@@ -84,7 +84,7 @@
     },
     "outlet:yahoo-sports": {
       "label": "Yahoo Sports",
-      "credibility": 12
+      "credibility": 16
     },
     "outlet:espn": {
       "label": "ESPN",
@@ -264,6 +264,10 @@
     },
     "reporter:shams-charania-phoenix": {
       "label": "Shams Charania. Phoenix (ESPN)",
+      "credibility": 18
+    },
+    "reporter:jason-quick": {
+      "label": "Jason Quick (The Athletic)",
       "credibility": 18
     },
     "ledger:nba-player-movement": {
@@ -780,12 +784,17 @@
         "mv-768efdde7b037c96",
         "mv-ef0018dfc3261423",
         "mv-8b9e35d067735cf3",
-        "mv-d6c5bab8f403b81a"
+        "mv-d6c5bab8f403b81a",
+        "mv-79dcf311d8fc891e",
+        "mv-47146df84036823c",
+        "mv-5d311963663a27d0",
+        "mv-bc7aa3581b23f3ec",
+        "mv-a98523229d26230d"
       ],
       "evidenceClass": "reported",
       "state": "unresolved",
       "firstSeenAt": "2026-10-01T01:04:56.000Z",
-      "lastMeaningfulAt": "2026-12-04T04:49:29.000Z",
+      "lastMeaningfulAt": "2026-12-05T08:36:48.000Z",
       "linkedPlayerIds": [
         "6442",
         "6583",
@@ -798,7 +807,9 @@
         "3136195",
         "3102531",
         "4395725",
-        "3059318"
+        "3059318",
+        "4397688",
+        "3975"
       ],
       "linkedTeamIds": [
         "6",
@@ -816,7 +827,10 @@
         "20",
         "21",
         "7",
-        "15"
+        "2",
+        "22",
+        "15",
+        "3"
       ]
     },
     {
@@ -1040,7 +1054,7 @@
         "mv-2b483867b36887de"
       ],
       "evidenceClass": "reported",
-      "state": "unresolved",
+      "state": "expired",
       "firstSeenAt": "2026-10-05T14:38:03.000Z",
       "lastMeaningfulAt": "2026-10-05T19:13:42.000Z",
       "linkedPlayerIds": [
@@ -1078,7 +1092,7 @@
     },
     {
       "id": "mv-contract-4683692-20261006",
-      "headline": "Cason Wallace, Karl-Anthony Towns and others: contract talks with the Knicks",
+      "headline": "Cason Wallace, Karl-Anthony Towns and others: extension talks with the Nuggets",
       "primaryClaimId": "mv-abb18f46843d904e",
       "claimIds": [
         "mv-d46db2f4a349df07",
@@ -1129,6 +1143,7 @@
         "mv-961e4debf02695d5",
         "mv-047fbd2024a280ef",
         "mv-0ade9d1b9c3c52d1",
+        "mv-cc501ac566eed455",
         "mv-espn-tx-34855363e48984d2"
       ],
       "evidenceClass": "reported",
@@ -2527,7 +2542,7 @@
     {
       "id": "mv-trade-3907497-20261113",
       "headline": "Dejounte Murray, Jalen Green and others: trade talk",
-      "primaryClaimId": "mv-d5a8e2cd51240b53",
+      "primaryClaimId": "mv-2e3d22a3325f9685",
       "claimIds": [
         "mv-465caecedfd1e76e",
         "mv-86bdca03ebff5bd2",
@@ -2591,6 +2606,8 @@
         "mv-d5a8e2cd51240b53",
         "mv-2be32cc54a179033",
         "mv-031fa692f00d73e7",
+        "mv-00da19c191c7467b",
+        "mv-2e3d22a3325f9685",
         "mv-espn-tx-7d353f4b645bcff3~mv-trade-3907497-20261113",
         "mv-espn-tx-c58fdf2e1fc1c354~mv-trade-3907497-20261113"
       ],
@@ -2604,7 +2621,8 @@
         "4395628",
         "4397688",
         "6442",
-        "3136193"
+        "3136193",
+        "3155526"
       ],
       "linkedTeamIds": [
         "3",
@@ -2613,6 +2631,7 @@
         "9",
         "13",
         "26",
+        "2",
         "6"
       ],
       "deal": {
@@ -2652,7 +2671,7 @@
           }
         ]
       },
-      "resolutionNote": "Traded to the Pelicans. Reports had named the Heat, the Warriors, the Lakers or the Jazz."
+      "resolutionNote": "Traded to the Pelicans. Reports had named the Heat, the Warriors, the Lakers, the Jazz or the Celtics."
     },
     {
       "id": "mv-trade-4251-20261114",
@@ -17275,6 +17294,166 @@
       "isOriginal": false
     },
     {
+      "id": "mv-cc501ac566eed455",
+      "clusterId": "mv-contract-4683692-20261006",
+      "summary": "Nuggets Say Nikola Jokic Extension Is 'No Brainer', League Monitoring For Possible Shift",
+      "claimType": "extension_talks",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "cites_report",
+      "publishedAt": "2026-12-04T12:31:30.000Z",
+      "sourceId": "reporter:brian-windhorst",
+      "sourceLabel": "RealGM, citing Brian Windhorst (ESPN)",
+      "reporterLabel": "Brian Windhorst, Anthony Slater",
+      "sourceUrl": "https://basketball.realgm.com/wiretap/288493/Nuggets-Say-Nikola-Jokic-Extension-Is-No-Brainer-League-Monitoring-For-Possible-Shift",
+      "playerIds": [
+        "3112335"
+      ],
+      "teamIds": [
+        "7"
+      ],
+      "isOriginal": false,
+      "negotiationSpecificity": "contact"
+    },
+    {
+      "id": "mv-79dcf311d8fc891e",
+      "clusterId": "mv-trade-6442-20261001",
+      "summary": "Celtics Former Star Kyrie Irving Linked to 3 East Teams in Blockbuster NBA Trade",
+      "claimType": "trade_interest",
+      "evidenceClass": "rumored",
+      "state": "unresolved",
+      "provenanceKind": "aggregation",
+      "publishedAt": "2026-12-04T13:08:47.000Z",
+      "sourceId": "outlet:heavy",
+      "sourceLabel": "Heavy",
+      "sourceUrl": "https://heavy.com/sports/nba/boston-celtics/celtics-kyrie-irving-east-teams-trade/",
+      "playerIds": [
+        "6442"
+      ],
+      "teamIds": [
+        "2"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-47146df84036823c",
+      "clusterId": "mv-trade-6442-20261001",
+      "summary": "Insider Suggests Anthony Davis’ Patience With Wizards Is Running Out Amid Growing Trade Rumors",
+      "claimType": "trade_interest",
+      "evidenceClass": "rumored",
+      "state": "unresolved",
+      "provenanceKind": "aggregation",
+      "publishedAt": "2026-12-04T16:11:08.000Z",
+      "sourceId": "outlet:basketball-news",
+      "sourceLabel": "Basketball News",
+      "sourceUrl": "https://www.basketballnews.com/news/basketballnews-nba-active-news-insider-ben-golliver-suggests-anthony-davis-patience-with-washington-wizards-is-running-out-amid-growing-trade-rumors/",
+      "playerIds": [
+        "6583"
+      ],
+      "teamIds": [
+        "27"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-5d311963663a27d0",
+      "clusterId": "mv-trade-6442-20261001",
+      "summary": "Clutch Scoops: Latest coach firings, Steph Curry injury update, trade rumors involving Anthony Davis, Trey Murphy III",
+      "claimType": "trade_interest",
+      "evidenceClass": "rumored",
+      "state": "unresolved",
+      "provenanceKind": "aggregation",
+      "publishedAt": "2026-12-04T19:01:18.000Z",
+      "sourceId": "outlet:clutchpoints",
+      "sourceLabel": "ClutchPoints",
+      "sourceUrl": "https://clutchpoints.com/nba/nba-stories/clutch-scoops-latest-coach-firings-steph-curry-injury-update-trade-rumors-anthony-davis-trey-murphy-iii",
+      "playerIds": [
+        "6583",
+        "4397688",
+        "3975"
+      ],
+      "teamIds": [],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-00da19c191c7467b",
+      "clusterId": "mv-trade-3907497-20261113",
+      "summary": "Celtics Get Zion Williamson Trade News After Major New Report From Top Insider",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "cites_report",
+      "publishedAt": "2026-12-04T22:23:58.000Z",
+      "sourceId": "outlet:heavy",
+      "sourceLabel": "Heavy",
+      "sourceUrl": "https://heavy.com/sports/nba/boston-celtics/celtics-zion-williamson-trade-news-insider/",
+      "playerIds": [
+        "4395628"
+      ],
+      "teamIds": [
+        "2"
+      ],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-bc7aa3581b23f3ec",
+      "clusterId": "mv-trade-6442-20261001",
+      "summary": "Anthony Davis is getting linked to 1 team in trade rumors",
+      "claimType": "trade_interest",
+      "evidenceClass": "rumored",
+      "state": "unresolved",
+      "provenanceKind": "aggregation",
+      "publishedAt": "2026-12-04T22:35:02.000Z",
+      "sourceId": "outlet:larry-brown-sports",
+      "sourceLabel": "Larry Brown Sports",
+      "sourceUrl": "https://larrybrownsports.com/basketball/anthony-davis-linked-team-trade-rumors-blazers/781128",
+      "playerIds": [
+        "6583"
+      ],
+      "teamIds": [],
+      "isOriginal": false
+    },
+    {
+      "id": "mv-2e3d22a3325f9685",
+      "clusterId": "mv-trade-3907497-20261113",
+      "summary": "Dillon Brooks admits Dejounte Murray trade was necessary: ‘We need a dawg’",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "official_statement",
+      "publishedAt": "2026-12-04T23:24:17.000Z",
+      "sourceId": "outlet:yahoo-sports",
+      "sourceLabel": "Yahoo Sports",
+      "sourceUrl": "https://sports.yahoo.com/nba/articles/dillon-brooks-admits-dejounte-murray-232417801.html",
+      "playerIds": [
+        "3155526",
+        "3907497"
+      ],
+      "teamIds": [],
+      "isOriginal": true
+    },
+    {
+      "id": "mv-a98523229d26230d",
+      "clusterId": "mv-trade-6442-20261001",
+      "summary": "Trail Blazers could target Anthony Davis",
+      "claimType": "trade_interest",
+      "evidenceClass": "reported",
+      "state": "unresolved",
+      "provenanceKind": "cites_report",
+      "publishedAt": "2026-12-05T08:36:48.000Z",
+      "sourceId": "reporter:jason-quick",
+      "sourceLabel": "TalkBasket, citing Jason Quick (The Athletic)",
+      "reporterLabel": "Jason Quick",
+      "sourceUrl": "https://www.talkbasket.net/232140-trail-blazers-could-target-anthony-davis",
+      "playerIds": [
+        "6583"
+      ],
+      "teamIds": [
+        "22"
+      ],
+      "isOriginal": false
+    },
+    {
       "id": "mv-nba-tx-4e7ca40ab1c09a09",
       "clusterId": "mv-contract-3907387-20260904",
       "summary": "Signed guard Ben Simmons to a Contract.",
@@ -18861,7 +19040,7 @@
         "4433247"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-04T11:38:10.613Z"
+      "resolvedAt": "2026-12-05T11:34:11.093Z"
     },
     {
       "clusterId": "mv-trade-2990984-20260922",
@@ -18899,7 +19078,7 @@
         "3136195"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-04T11:38:10.613Z"
+      "resolvedAt": "2026-12-05T11:34:11.093Z"
     },
     {
       "clusterId": "mv-contract-4433629-20260930",
@@ -18917,7 +19096,7 @@
         "4395625"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-04T11:38:10.613Z"
+      "resolvedAt": "2026-12-05T11:34:11.093Z"
     },
     {
       "clusterId": "mv-contract-4432241-20261001",
@@ -18935,7 +19114,7 @@
         "3102531"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-04T11:38:10.613Z"
+      "resolvedAt": "2026-12-05T11:34:11.093Z"
     },
     {
       "clusterId": "mv-contract-4701208-20261002",
@@ -18943,7 +19122,7 @@
         "4701208"
       ],
       "outcome": "expired",
-      "resolvedAt": "2026-12-04T11:38:10.613Z"
+      "resolvedAt": "2026-12-05T11:34:11.093Z"
     },
     {
       "clusterId": "mv-contract-4709138-20261002",
@@ -18955,6 +19134,14 @@
       "resolvedAt": "2026-10-10T12:00:00.000Z",
       "transactionRef": "nba-tx-2ca8f86bb5e24687",
       "suppressTradeSpeculation": false
+    },
+    {
+      "clusterId": "mv-trade-4278078-20261005",
+      "playerIds": [
+        "4278078"
+      ],
+      "outcome": "expired",
+      "resolvedAt": "2026-12-05T11:34:11.093Z"
     },
     {
       "clusterId": "mv-contract-4683692-20261006",
@@ -19108,12 +19295,13 @@
         "4395628",
         "4397688",
         "6442",
-        "3136193"
+        "3136193",
+        "3155526"
       ],
       "outcome": "partially_materialized",
       "resolvedAt": "2026-12-03T12:00:00.000Z",
       "transactionRef": "espn-tx-c58fdf2e1fc1c354",
-      "note": "Traded to the Pelicans. Reports had named the Heat, the Warriors, the Lakers or the Jazz.",
+      "note": "Traded to the Pelicans. Reports had named the Heat, the Warriors, the Lakers, the Jazz or the Celtics.",
       "suppressTradeSpeculation": true
     },
     {
